@@ -1,7 +1,6 @@
 {
   "streamers": [
     {
-      "id": 1,
       "name": "Bruce",
       "tag": "@brucegrover84",
       "avatar": "/assets/images/streamers/brucegrover84.jpg",
@@ -17,7 +16,6 @@
       }
     },
     {
-      "id": 2,
       "name": "Septi",
       "tag": "@septi_chl",
       "avatar": "/assets/images/streamers/septi.jpeg",
@@ -32,7 +30,6 @@
       }
     },
     {
-      "id": 3,
       "name": "DeusVult",
       "tag": "@deusvult_01",
       "avatar": "/assets/images/streamers/deusvult.jpeg",
@@ -47,7 +44,6 @@
       }
     },
     {
-      "id": 4,
       "name": "Roy Directo",
       "tag": "@roydirecto",
       "avatar": "/assets/images/streamers/roydirecto.jpeg",
@@ -64,7 +60,6 @@
       }
     },
     {
-      "id": 5,
       "name": "VENGADOR.FACH",
       "tag": "@vengador.fach",
       "avatar": "/assets/images/streamers/vengador.fach.jpeg",
@@ -79,7 +74,6 @@
       }
     },
     {
-      "id": 6,
       "name": "🇲🇽Arno☯️🜏🕯️🇲🇽",
       "tag": "@arno.vt",
       "avatar": "/assets/images/streamers/arno.vt.jpeg",
@@ -94,7 +88,6 @@
       }
     },
     {
-      "id": 7,
       "name": "AllOneKing",
       "tag": "@alloneking33",
       "avatar": "/assets/images/streamers/alloneking33.jpeg",
@@ -106,6 +99,20 @@
       },
       "socials": {
         "tiktok": "https://www.tiktok.com/@alloneking33"
+      }
+    },
+    {
+      "name": "Icaro Dragons",
+      "tag": "@IcaroDragons",
+      "avatar": "/assets/images/streamers/icarodragons.jpg",
+      "country": "ES",
+      "language": "ES",
+      "description": {
+        "es": "IcaroDragons | Metalstorm Technical Specialist. Análisis táctico, optimización de hangares y estrategia competitiva de alto nivel en Metalstorm.",
+        "en": "IcaroDragons | Metalstorm Technical Specialist. Tactical analysis, hangar optimization, and high-level competitive strategy in Metalstorm."
+      },
+      "socials": {
+        "youtube": "https://www.youtube.com/@IcaroDragons"
       }
     }
   ]

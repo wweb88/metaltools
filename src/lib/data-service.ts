@@ -57,7 +57,6 @@ export interface StreamerSocials {
 }
 
 export interface StreamerInfo {
-  id: number | string;
   name: string;
   tag?: string;
   avatar: string;

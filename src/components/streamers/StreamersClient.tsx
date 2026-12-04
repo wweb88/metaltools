@@ -126,6 +126,15 @@ function getFlagUrl(country?: string): string | null {
   return `https://flagcdn.com/w40/${trimmed.toLowerCase()}.png`;
 }
 
+function shuffleArray<T>(items: T[]): T[] {
+  const shuffled = [...items];
+  for (let i = shuffled.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [shuffled[i], shuffled[j]] = [shuffled[j], shuffled[i]];
+  }
+  return shuffled;
+}
+
 export function StreamersClient() {
   const { language, t } = useLanguage();
   const [streamers, setStreamers] = useState<StreamerInfo[]>([]);
@@ -139,13 +148,19 @@ export function StreamersClient() {
   };
 
   useEffect(() => {
+    let active = true;
     async function load() {
       setLoading(true);
       const data = await fetchStreamersInfo();
-      setStreamers(data);
-      setLoading(false);
+      if (active) {
+        setStreamers(shuffleArray(data));
+        setLoading(false);
+      }
     }
     load();
+    return () => {
+      active = false;
+    };
   }, []);
 
   if (loading) {
@@ -198,7 +213,7 @@ export function StreamersClient() {
 
           return (
             <motion.article
-              key={streamer.id}
+              key={streamer.tag || `${streamer.name}-${idx}`}
               initial={{ opacity: 0, y: 24 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.4, delay: idx * 0.1 }}
