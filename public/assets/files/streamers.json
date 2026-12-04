@@ -92,6 +92,21 @@
       "socials": {
         "tiktok": "https://www.tiktok.com/@arno.vt"
       }
+    },
+    {
+      "id": 7,
+      "name": "AllOneKing",
+      "tag": "@alloneking33",
+      "avatar": "/assets/images/streamers/alloneking33.jpeg",
+      "country": "US",
+      "language": "EN",
+      "description": {
+        "es": "3229 Kilo, SOY ONE. TODAS LAS ALMAS SON TANTO MASCULINAS COMO FEMENINAS; la dualidad es un HECHO. ΛLLΩNE KING 94’ 🇵🇭🇪🇸🇵🇷 VIVAT RES NOVAE 💜JOAM+OIR💜",
+        "en": "♐️⛎3229 Kilo, I AM ONE. ALL SOULS ARE BOTH MALE AND FEMALE, duality is FACT ΛLLΩNE KING 94’ 🇵🇭🇪🇸🇵🇷 VIVAT RES NOVAE 💜JOAM+OIR💜"
+      },
+      "socials": {
+        "tiktok": "https://www.tiktok.com/@alloneking33"
+      }
     }
   ]
 }
