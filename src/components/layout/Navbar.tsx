@@ -15,6 +15,7 @@ import {
   ChevronLeft,
   ChevronRight,
   Radio,
+  Radar,
 } from "lucide-react";
 import { useLanguage } from "@/i18n/LanguageContext";
 
@@ -51,6 +52,7 @@ export function Navbar() {
 
   const navItems = [
     { name: t.nav.home, path: "/", icon: Home },
+    { name: t.nav.rotation, path: "/rotation", icon: Radar },
     // { name: t.nav.squadTool, path: "/squad-tool", icon: Crosshair },
     { name: t.nav.levelCalculator, path: "/level-calculator", icon: Calculator },
     // { name: t.nav.rules, path: "/reglamentos", icon: ScrollText },

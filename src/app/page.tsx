@@ -1,18 +1,13 @@
 "use client";
-import { Hero3DWrapper } from "@/components/home/Hero3DWrapper";
 import { motion } from "framer-motion";
-import Link from "next/link";
-import { ArrowRight, Calculator, Crosshair } from "lucide-react";
 import { useLanguage } from "@/i18n/LanguageContext";
 
 export default function Home() {
   const { t } = useLanguage();
 
   return (
-    <div className="relative flex-1 flex flex-col justify-center items-center min-h-[calc(100vh-64px)] md:min-h-screen text-center p-6 overflow-hidden">
-      <Hero3DWrapper />
-      
-      <div className="relative z-10 flex flex-col items-center justify-center max-w-4xl mx-auto mt-8">
+    <div className="relative flex-1 flex flex-col justify-center items-center min-h-[calc(100vh-64px)] md:min-h-screen text-center p-4 md:p-8 overflow-hidden">
+      <div className="relative z-10 flex flex-col items-center justify-center w-full max-w-[1600px] mx-auto mt-8">
         
         {/* Animated Logo */}
         <motion.div

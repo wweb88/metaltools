@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0b101b"/>
+      <stop offset="55%" stop-color="#17263f"/>
+      <stop offset="100%" stop-color="#2c4466"/>
+    </linearGradient>
+    <radialGradient id="padGlow" cx="62%" cy="68%" r="32%">
+      <stop offset="0%" stop-color="#48c9ff" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#48c9ff" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="64" height="64" patternUnits="userSpaceOnUse">
+      <path d="M 64 0 L 0 0 0 64" fill="none" stroke="#85d7ff" stroke-opacity="0.06" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1280" height="720" fill="url(#sky)"/>
+  <rect width="1280" height="720" fill="url(#padGlow)"/>
+  <rect width="1280" height="720" fill="url(#grid)"/>
+  <rect x="745" y="160" width="28" height="360" fill="#1d324d"/>
+  <path d="M745 190 L805 190 M745 245 L805 245 M745 300 L805 300 M745 355 L805 355" stroke="#53c2ff" stroke-opacity="0.4" stroke-width="3"/>
+  <path d="M815 520 L815 215 L830 165 L845 215 L845 520 Z" fill="#2a4869"/>
+  <rect x="826" y="195" width="8" height="240" fill="#9be4ff" fill-opacity="0.28"/>
+  <path d="M0 530 L320 500 L540 520 L1280 520 L1280 720 L0 720 Z" fill="#0d1724"/>
+  <circle cx="830" cy="520" r="14" fill="#ff9e42" fill-opacity="0.55"/>
+</svg>

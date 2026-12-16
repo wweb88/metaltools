@@ -175,7 +175,7 @@ export function StreamersClient() {
   }
 
   return (
-    <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 md:py-12 space-y-12">
+    <div className="w-full max-w-[1600px] mx-auto px-4 md:px-8 py-8 md:py-12 space-y-12">
       {/* HERO HEADER */}
       <header className="relative overflow-hidden rounded-3xl border border-white/10 bg-gradient-to-br from-[#0b0f19] via-[#131b2e] to-[#0b0f19] p-8 md:p-14 text-center shadow-[0_0_50px_rgba(0,0,0,0.6)]">
         <div className="absolute -top-24 left-1/2 -translate-x-1/2 w-[500px] h-[250px] bg-[var(--color-gaming-accent)] opacity-15 blur-[120px] pointer-events-none" />

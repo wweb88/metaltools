@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0b1523"/>
+      <stop offset="55%" stop-color="#19334d"/>
+      <stop offset="100%" stop-color="#2b5170"/>
+    </linearGradient>
+    <pattern id="grid" width="64" height="64" patternUnits="userSpaceOnUse">
+      <path d="M 64 0 L 0 0 0 64" fill="none" stroke="#8ad8ff" stroke-opacity="0.06" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1280" height="720" fill="url(#sky)"/>
+  <rect width="1280" height="720" fill="url(#grid)"/>
+  <rect y="500" width="1280" height="220" fill="#0d2133"/>
+  <path d="M410 500 L440 320 L520 320 L545 250 L640 250 L660 205 L710 205 L730 250 L820 250 L845 330 L930 330 L960 500 Z" fill="#14293d"/>
+  <path d="M470 320 L470 500 M590 250 L590 500 M780 250 L780 500 M890 330 L890 500" stroke="#4fb7e8" stroke-opacity="0.18" stroke-width="2"/>
+  <rect x="652" y="218" width="68" height="10" fill="#4fb7e8" fill-opacity="0.45"/>
+  <rect x="556" y="284" width="248" height="6" fill="#ff9d42" fill-opacity="0.45"/>
+  <path d="M0 540 L1280 540 M0 585 L1280 585 M0 638 L1280 638" stroke="#8ad8ff" stroke-opacity="0.12" stroke-width="1.5" stroke-dasharray="18 14"/>
+  <path d="M0 520 L210 475 L340 505 L340 720 L0 720 Z" fill="#0a1622"/>
+  <path d="M980 510 L1110 465 L1280 495 L1280 720 L980 720 Z" fill="#0a1622"/>
+</svg>

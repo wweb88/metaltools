@@ -106,7 +106,7 @@ export function HangarClient() {
   }, [activeGalleryPlane, selectedGameMode]);
 
   return (
-    <div className="max-w-[1600px] mx-auto p-4 md:p-8 space-y-8">
+    <div className="w-full max-w-[1600px] mx-auto p-4 md:p-8 space-y-8">
       <div className="space-y-4">
         <div className="flex items-center gap-3">
           <Plane className="w-7 h-7 text-[var(--color-gaming-secondary)] shrink-0" />

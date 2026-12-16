@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#120c11"/>
+      <stop offset="55%" stop-color="#331515"/>
+      <stop offset="100%" stop-color="#702418"/>
+    </linearGradient>
+    <radialGradient id="caldera" cx="56%" cy="52%" r="36%">
+      <stop offset="0%" stop-color="#ff6d2e" stop-opacity="0.6"/>
+      <stop offset="100%" stop-color="#ff6d2e" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="64" height="64" patternUnits="userSpaceOnUse">
+      <path d="M 64 0 L 0 0 0 64" fill="none" stroke="#ff9a62" stroke-opacity="0.06" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1280" height="720" fill="url(#sky)"/>
+  <rect width="1280" height="720" fill="url(#caldera)"/>
+  <rect width="1280" height="720" fill="url(#grid)"/>
+  <path d="M0 540 L240 430 L450 280 L610 280 L760 260 L920 280 L1110 435 L1280 510 L1280 720 L0 720 Z" fill="#1e0f10"/>
+  <path d="M580 280 L690 365 L750 280 Z" fill="#ff6d2e" fill-opacity="0.55"/>
+  <path d="M675 350 L650 520 L695 660" fill="none" stroke="#ff7a33" stroke-opacity="0.45" stroke-width="6"/>
+  <path d="M0 615 L340 555 L640 595 L980 545 L1280 600 L1280 720 L0 720 Z" fill="#11090a"/>
+</svg>

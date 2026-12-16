@@ -1,0 +1,2785 @@
+{
+  "bundleVersion": "20796.5.3590",
+  "clientBuildId": "aircombat_windows-epic_dd1e887b_2026-12-08_21-33",
+  "source": "event-schedule.config (game-mode-event-slot:slot-1)",
+  "identifier": "slot-1",
+  "referenceUnixSeconds": 1483315200,
+  "repeatAfterSeconds": 604800,
+  "slotDurationSeconds": 1800,
+  "maps": {
+    "Canyon": {
+      "configId": "CanyonMapConfig",
+      "nameEn": "Crimson Canyon",
+      "nameEs": "Cañón carmesí",
+      "variants": [
+        "day",
+        "sunrise"
+      ]
+    },
+    "Colossus": {
+      "configId": "ColossusMapConfig",
+      "nameEn": "Colossus",
+      "nameEs": "Coloso",
+      "variants": [
+        "day"
+      ]
+    },
+    "Seastacks": {
+      "configId": "SeastacksMapConfig",
+      "nameEn": "Stormbreak",
+      "nameEs": "Tormenta desatada",
+      "variants": [
+        "day"
+      ]
+    },
+    "Arctic": {
+      "configId": "ArcticMapConfig",
+      "nameEn": "Icebound",
+      "nameEs": "Rumbo al hielo",
+      "variants": [
+        "day",
+        "snow"
+      ]
+    },
+    "Volcano": {
+      "configId": "VolcanoMapConfig",
+      "nameEn": "Crucible",
+      "nameEs": "Crisol",
+      "variants": [
+        "day"
+      ]
+    },
+    "Stoneforest": {
+      "configId": "StoneforestMapConfig",
+      "nameEn": "Stone Forest",
+      "nameEs": "Bosque de Piedra",
+      "variants": [
+        "day"
+      ]
+    },
+    "Countdown": {
+      "configId": "CountdownMapConfig",
+      "nameEn": "Countdown",
+      "nameEs": "Cuenta atrás",
+      "variants": [
+        "day"
+      ]
+    }
+  },
+  "modes": {
+    "deathmatch": {
+      "code": "TDM",
+      "nameEn": "Team Deathmatch",
+      "nameEs": "Combate a muerte por equipos",
+      "descriptionEn": "First team to 20 kills wins. If the timer runs out, the team with the most kills wins.",
+      "descriptionEs": "Ganará el primer equipo que logre 20 bajas. Si se acaba el tiempo, ganará el equipo que haya causado más bajas.",
+      "accentColor": "#4a9be0"
+    },
+    "control": {
+      "code": "SA",
+      "nameEn": "Air Superiority",
+      "nameEs": "Superioridad aérea",
+      "descriptionEn": "Fly through control points to capture them. The team with more control points will gain score over time. The first team to reach a score of 200 wins.",
+      "descriptionEs": "Atraviesa puntos de control para capturarlos. El equipo con más puntos de control ganará puntuación con el tiempo. Ganará el primer equipo que alcance una puntuación de 200.",
+      "accentColor": "#2fbcd6"
+    },
+    "prioritytarget": {
+      "code": "PT",
+      "nameEn": "Priority Target",
+      "nameEs": "Objetivo prioritario",
+      "descriptionEn": "Capture the objective to become the Priority Target then stay alive to score points!",
+      "descriptionEs": "¡Captura el objetivo para convertirte en objetivo prioritario y mantente con vida para conseguir puntos!",
+      "accentColor": "#a06ad9"
+    }
+  },
+  "events": [
+    {
+      "index": 0,
+      "startTimeUnixSeconds": 0,
+      "map": "Canyon",
+      "variant": "day",
+      "mode": "deathmatch",
+      "eventId": "generated-event:Canyon:day:deathmatch:arcade:5:none:false"
+    },
+    {
+      "index": 1,
+      "startTimeUnixSeconds": 1800,
+      "map": "Colossus",
+      "variant": "day",
+      "mode": "control",
+      "eventId": "generated-event:Colossus:day:control:arcade:5:none:false"
+    },
+    {
+      "index": 2,
+      "startTimeUnixSeconds": 3600,
+      "map": "Seastacks",
+      "variant": "day",
+      "mode": "deathmatch",
+      "eventId": "generated-event:Seastacks:day:deathmatch:arcade:5:none:false"
+    },
+    {
+      "index": 3,
+      "startTimeUnixSeconds": 5400,
+      "map": "Stoneforest",
+      "variant": "day",
+      "mode": "prioritytarget",
+      "eventId": "generated-event:Stoneforest:day:prioritytarget:arcade:5:none:false"
+    },
+    {
+      "index": 4,
+      "startTimeUnixSeconds": 7200,
+      "map": "Arctic",
+      "variant": "snow",
+      "mode": "deathmatch",
+      "eventId": "generated-event:Arctic:snow:deathmatch:arcade:5:none:false"
+    },
+    {
+      "index": 5,
+      "startTimeUnixSeconds": 9000,
+      "map": "Countdown",
+      "variant": "day",
+      "mode": "control",
+      "eventId": "generated-event:Countdown:day:control:arcade:5:none:false"
+    },
+    {
+      "index": 6,
+      "startTimeUnixSeconds": 10800,
+      "map": "Colossus",
+      "variant": "day",
+      "mode": "deathmatch",
+      "eventId": "generated-event:Colossus:day:deathmatch:arcade:5:none:false"
+    },
+    {
+      "index": 7,
+      "startTimeUnixSeconds": 12600,
+      "map": "Volcano",
+      "variant": "day",
+      "mode": "prioritytarget",
+      "eventId": "generated-event:Volcano:day:prioritytarget:arcade:5:none:false"
+    },
+    {
+      "index": 8,
+      "startTimeUnixSeconds": 14400,
+      "map": "Canyon",
+      "variant": "day",
+      "mode": "deathmatch",
+      "eventId": "generated-event:Canyon:day:deathmatch:arcade:5:none:false"
+    },
+    {
+      "index": 9,
+      "startTimeUnixSeconds": 16200,
+      "map": "Seastacks",
+      "variant": "day",
+      "mode": "control",
+      "eventId": "generated-event:Seastacks:day:control:arcade:5:none:false"
+    },
+    {
+      "index": 10,
+      "startTimeUnixSeconds": 18000,
+      "map": "Arctic",
+      "variant": "snow",
+      "mode": "deathmatch",
+      "eventId": "generated-event:Arctic:snow:deathmatch:arcade:5:none:false"
+    },
+    {
+      "index": 11,
+      "startTimeUnixSeconds": 19800,
+      "map": "Stoneforest",
+      "variant": "day",
+      "mode": "prioritytarget",
+      "eventId": "generated-event:Stoneforest:day:prioritytarget:arcade:5:none:false"
+    },
+    {
+      "index": 12,
+      "startTimeUnixSeconds": 21600,
+      "map": "Colossus",
+      "variant": "day",
+      "mode": "deathmatch",
+      "eventId": "generated-event:Colossus:day:deathmatch:arcade:5:none:false"
+    },
+    {
+      "index": 13,
+      "startTimeUnixSeconds": 23400,
+      "map": "Countdown",
+      "variant": "day",
+      "mode": "control",
+      "eventId": "generated-event:Countdown:day:control:arcade:5:none:false"
+    },
+    {
+      "index": 14,
+      "startTimeUnixSeconds": 25200,
+      "map": "Canyon",
+      "variant": "day",
+      "mode": "deathmatch",
+      "eventId": "generated-event:Canyon:day:deathmatch:arcade:5:none:false"
+    },
+    {
+      "index": 15,
+      "startTimeUnixSeconds": 27000,
+      "map": "Volcano",
+      "variant": "day",
+      "mode": "prioritytarget",
+      "eventId": "generated-event:Volcano:day:prioritytarget:arcade:5:none:false"
+    },
+    {
+      "index": 16,
+      "startTimeUnixSeconds": 28800,
+      "map": "Seastacks",
+      "variant": "day",
+      "mode": "deathmatch",
+      "eventId": "generated-event:Seastacks:day:deathmatch:arcade:5:none:false"
+    },
+    {
+      "index": 17,
+      "startTimeUnixSeconds": 30600,
+      "map": "Stoneforest",
+      "variant": "day",
+      "mode": "control",
+      "eventId": "generated-event:Stoneforest:day:control:arcade:5:none:false"
+    },
+    {
+      "index": 18,
+      "startTimeUnixSeconds": 32400,
+      "map": "Arctic",
+      "variant": "day",
+      "mode": "deathmatch",
+      "eventId": "generated-event:Arctic:day:deathmatch:arcade:5:none:false"
+    },
+    {
+      "index": 19,
+      "startTimeUnixSeconds": 34200,
+      "map": "Colossus",
+      "variant": "day",
+      "mode": "prioritytarget",
+      "eventId": "generated-event:Colossus:day:prioritytarget:arcade:5:none:false"
+    },
+    {
+      "index": 20,
+      "startTimeUnixSeconds": 36000,
+      "map": "Canyon",
+      "variant": "day",
+      "mode": "deathmatch",
+      "eventId": "generated-event:Canyon:day:deathmatch:arcade:5:none:false"
+    },
+    {
+      "index": 21,
+      "startTimeUnixSeconds": 37800,
+      "map": "Seastacks",
+      "variant": "day",
+      "mode": "control",
+      "eventId": "generated-event:Seastacks:day:control:arcade:5:none:false"
+    },
+    {
+      "index": 22,
+      "startTimeUnixSeconds": 39600,
+      "map": "Volcano",
+      "variant": "day",
+      "mode": "deathmatch",
+      "eventId": "generated-event:Volcano:day:deathmatch:arcade:5:none:false"
+    },
+    {
+      "index": 23,
+      "startTimeUnixSeconds": 41400,
+      "map": "Stoneforest",
+      "variant": "day",
+      "mode": "prioritytarget",
+      "eventId": "generated-event:Stoneforest:day:prioritytarget:arcade:5:none:false"
+    },
+    {
+      "index": 24,
+      "startTimeUnixSeconds": 43200,
+      "map": "Countdown",
+      "variant": "day",
+      "mode": "deathmatch",
+      "eventId": "generated-event:Countdown:day:deathmatch:arcade:5:none:false"
+    },
+    {
+      "index": 25,
+      "startTimeUnixSeconds": 45000,
+      "map": "Arctic",
+      "variant": "snow",
+      "mode": "control",
+      "eventId": "generated-event:Arctic:snow:control:arcade:5:none:false"
+    },
+    {
+      "index": 26,
+      "startTimeUnixSeconds": 46800,
+      "map": "Colossus",
+      "variant": "day",
+      "mode": "deathmatch",
+      "eventId": "generated-event:Colossus:day:deathmatch:arcade:5:none:false"
+    },
+    {
+      "index": 27,
+      "startTimeUnixSeconds": 48600,
+      "map": "Canyon",
+      "variant": "day",
+      "mode": "prioritytarget",
+      "eventId": "generated-event:Canyon:day:prioritytarget:arcade:5:none:false"
+    },
+    {
+      "index": 28,
+      "startTimeUnixSeconds": 50400,
+      "map": "Seastacks",
+      "variant": "day",
+      "mode": "deathmatch",
+      "eventId": "generated-event:Seastacks:day:deathmatch:arcade:5:none:false"
+    },
+    {
+      "index": 29,
+      "startTimeUnixSeconds": 52200,
+      "map": "Stoneforest",
+      "variant": "day",
+      "mode": "control",
+      "eventId": "generated-event:Stoneforest:day:control:arcade:5:none:false"
+    },
+    {
+      "index": 30,
+      "startTimeUnixSeconds": 54000,
+      "map": "Volcano",
+      "variant": "day",
+      "mode": "deathmatch",
+      "eventId": "generated-event:Volcano:day:deathmatch:arcade:5:none:false"
+    },
+    {
+      "index": 31,
+      "startTimeUnixSeconds": 55800,
+      "map": "Arctic",
+      "variant": "snow",
+      "mode": "prioritytarget",
+      "eventId": "generated-event:Arctic:snow:prioritytarget:arcade:5:none:false"
+    },
+    {
+      "index": 32,
+      "startTimeUnixSeconds": 57600,
+      "map": "Canyon",
+      "variant": "day",
+      "mode": "deathmatch",
+      "eventId": "generated-event:Canyon:day:deathmatch:arcade:5:none:false"
+    },
+    {
+      "index": 33,
+      "startTimeUnixSeconds": 59400,
+      "map": "Countdown",
+      "variant": "day",
+      "mode": "control",
+      "eventId": "generated-event:Countdown:day:control:arcade:5:none:false"
+    },
+    {
+      "index": 34,
+      "startTimeUnixSeconds": 61200,
+      "map": "Seastacks",
+      "variant": "day",
+      "mode": "deathmatch",
+      "eventId": "generated-event:Seastacks:day:deathmatch:arcade:5:none:false"
+    },
+    {
+      "index": 35,
+      "startTimeUnixSeconds": 63000,
+      "map": "Volcano",
+      "variant": "day",
+      "mode": "prioritytarget",
+      "eventId": "generated-event:Volcano:day:prioritytarget:arcade:5:none:false"
+    },
+    {
+      "index": 36,
+      "startTimeUnixSeconds": 64800,
+      "map": "Colossus",
+      "variant": "day",
+      "mode": "deathmatch",
+      "eventId": "generated-event:Colossus:day:deathmatch:arcade:5:none:false"
+    },
+    {
+      "index": 37,
+      "startTimeUnixSeconds": 66600,
+      "map": "Canyon",
+      "variant": "sunrise",
+      "mode": "control",
+      "eventId": "generated-event:Canyon:sunrise:control:arcade:5:none:false"
+    },
+    {
+      "index": 38,
+      "startTimeUnixSeconds": 68400,
+      "map": "Stoneforest",
+      "variant": "day",
+      "mode": "deathmatch",
+      "eventId": "generated-event:Stoneforest:day:deathmatch:arcade:5:none:false"
+    },
+    {
+      "index": 39,
+      "startTimeUnixSeconds": 70200,
+      "map": "Arctic",
+      "variant": "day",
+      "mode": "prioritytarget",
+      "eventId": "generated-event:Arctic:day:prioritytarget:arcade:5:none:false"
+    },
+    {
+      "index": 40,
+      "startTimeUnixSeconds": 72000,
+      "map": "Seastacks",
+      "variant": "day",
+      "mode": "deathmatch",
+      "eventId": "generated-event:Seastacks:day:deathmatch:arcade:5:none:false"
+    },
+    {
+      "index": 41,
+      "startTimeUnixSeconds": 73800,
+      "map": "Countdown",
+      "variant": "day",
+      "mode": "control",
+      "eventId": "generated-event:Countdown:day:control:arcade:5:none:false"
+    },
+    {
+      "index": 42,
+      "startTimeUnixSeconds": 75600,
+      "map": "Volcano",
+      "variant": "day",
+      "mode": "deathmatch",
+      "eventId": "generated-event:Volcano:day:deathmatch:arcade:5:none:false"
+    },
+    {
+      "index": 43,
+      "startTimeUnixSeconds": 77400,
+      "map": "Colossus",
+      "variant": "day",
+      "mode": "prioritytarget",
+      "eventId": "generated-event:Colossus:day:prioritytarget:arcade:5:none:false"
+    },
+    {
+      "index": 44,
+      "startTimeUnixSeconds": 79200,
+      "map": "Canyon",
+      "variant": "day",
+      "mode": "deathmatch",
+      "eventId": "generated-event:Canyon:day:deathmatch:arcade:5:none:false"
+    },
+    {
+      "index": 45,
+      "startTimeUnixSeconds": 81000,
+      "map": "Stoneforest",
+      "variant": "day",
+      "mode": "control",
+      "eventId": "generated-event:Stoneforest:day:control:arcade:5:none:false"
+    },
+    {
+      "index": 46,
+      "startTimeUnixSeconds": 82800,
+      "map": "Seastacks",
+      "variant": "day",
+      "mode": "deathmatch",
+      "eventId": "generated-event:Seastacks:day:deathmatch:arcade:5:none:false"
+    },
+    {
+      "index": 47,
+      "startTimeUnixSeconds": 84600,
+      "map": "Volcano",
+      "variant": "day",
+      "mode": "prioritytarget",
+      "eventId": "generated-event:Volcano:day:prioritytarget:arcade:5:none:false"
+    },
+    {
+      "index": 48,
+      "startTimeUnixSeconds": 86400,
+      "map": "Colossus",
+      "variant": "day",
+      "mode": "deathmatch",
+      "eventId": "generated-event:Colossus:day:deathmatch:arcade:5:none:false"
+    },
+    {
+      "index": 49,
+      "startTimeUnixSeconds": 88200,
+      "map": "Arctic",
+      "variant": "snow",
+      "mode": "control",
+      "eventId": "generated-event:Arctic:snow:control:arcade:5:none:false"
+    },
+    {
+      "index": 50,
+      "startTimeUnixSeconds": 90000,
+      "map": "Countdown",
+      "variant": "day",
+      "mode": "deathmatch",
+      "eventId": "generated-event:Countdown:day:deathmatch:arcade:5:none:false"
+    },
+    {
+      "index": 51,
+      "startTimeUnixSeconds": 91800,
+      "map": "Canyon",
+      "variant": "day",
+      "mode": "prioritytarget",
+      "eventId": "generated-event:Canyon:day:prioritytarget:arcade:5:none:false"
+    },
+    {
+      "index": 52,
+      "startTimeUnixSeconds": 93600,
+      "map": "Seastacks",
+      "variant": "day",
+      "mode": "deathmatch",
+      "eventId": "generated-event:Seastacks:day:deathmatch:arcade:5:none:false"
+    },
+    {
+      "index": 53,
+      "startTimeUnixSeconds": 95400,
+      "map": "Colossus",
+      "variant": "day",
+      "mode": "control",
+      "eventId": "generated-event:Colossus:day:control:arcade:5:none:false"
+    },
+    {
+      "index": 54,
+      "startTimeUnixSeconds": 97200,
+      "map": "Stoneforest",
+      "variant": "day",
+      "mode": "deathmatch",
+      "eventId": "generated-event:Stoneforest:day:deathmatch:arcade:5:none:false"
+    },
+    {
+      "index": 55,
+      "startTimeUnixSeconds": 99000,
+      "map": "Volcano",
+      "variant": "day",
+      "mode": "prioritytarget",
+      "eventId": "generated-event:Volcano:day:prioritytarget:arcade:5:none:false"
+    },
+    {
+      "index": 56,
+      "startTimeUnixSeconds": 100800,
+      "map": "Arctic",
+      "variant": "day",
+      "mode": "deathmatch",
+      "eventId": "generated-event:Arctic:day:deathmatch:arcade:5:none:false"
+    },
+    {
+      "index": 57,
+      "startTimeUnixSeconds": 102600,
+      "map": "Canyon",
+      "variant": "day",
+      "mode": "control",
+      "eventId": "generated-event:Canyon:day:control:arcade:5:none:false"
+    },
+    {
+      "index": 58,
+      "startTimeUnixSeconds": 104400,
+      "map": "Countdown",
+      "variant": "day",
+      "mode": "deathmatch",
+      "eventId": "generated-event:Countdown:day:deathmatch:arcade:5:none:false"
+    },
+    {
+      "index": 59,
+      "startTimeUnixSeconds": 106200,
+      "map": "Colossus",
+      "variant": "day",
+      "mode": "prioritytarget",
+      "eventId": "generated-event:Colossus:day:prioritytarget:arcade:5:none:false"
+    },
+    {
+      "index": 60,
+      "startTimeUnixSeconds": 108000,
+      "map": "Seastacks",
+      "variant": "day",
+      "mode": "deathmatch",
+      "eventId": "generated-event:Seastacks:day:deathmatch:arcade:5:none:false"
+    },
+    {
+      "index": 61,
+      "startTimeUnixSeconds": 109800,
+      "map": "Arctic",
+      "variant": "snow",
+      "mode": "control",
+      "eventId": "generated-event:Arctic:snow:control:arcade:5:none:false"
+    },
+    {
+      "index": 62,
+      "startTimeUnixSeconds": 111600,
+      "map": "Stoneforest",
+      "variant": "day",
+      "mode": "deathmatch",
+      "eventId": "generated-event:Stoneforest:day:deathmatch:arcade:5:none:false"
+    },
+    {
+      "index": 63,
+      "startTimeUnixSeconds": 113400,
+      "map": "Volcano",
+      "variant": "day",
+      "mode": "prioritytarget",
+      "eventId": "generated-event:Volcano:day:prioritytarget:arcade:5:none:false"
+    },
+    {
+      "index": 64,
+      "startTimeUnixSeconds": 115200,
+      "map": "Colossus",
+      "variant": "day",
+      "mode": "deathmatch",
+      "eventId": "generated-event:Colossus:day:deathmatch:arcade:5:none:false"
+    },
+    {
+      "index": 65,
+      "startTimeUnixSeconds": 117000,
+      "map": "Canyon",
+      "variant": "day",
+      "mode": "control",
+      "eventId": "generated-event:Canyon:day:control:arcade:5:none:false"
+    },
+    {
+      "index": 66,
+      "startTimeUnixSeconds": 118800,
+      "map": "Seastacks",
+      "variant": "day",
+      "mode": "deathmatch",
+      "eventId": "generated-event:Seastacks:day:deathmatch:arcade:5:none:false"
+    },
+    {
+      "index": 67,
+      "startTimeUnixSeconds": 120600,
+      "map": "Arctic",
+      "variant": "snow",
+      "mode": "prioritytarget",
+      "eventId": "generated-event:Arctic:snow:prioritytarget:arcade:5:none:false"
+    },
+    {
+      "index": 68,
+      "startTimeUnixSeconds": 122400,
+      "map": "Countdown",
+      "variant": "day",
+      "mode": "deathmatch",
+      "eventId": "generated-event:Countdown:day:deathmatch:arcade:5:none:false"
+    },
+    {
+      "index": 69,
+      "startTimeUnixSeconds": 124200,
+      "map": "Colossus",
+      "variant": "day",
+      "mode": "control",
+      "eventId": "generated-event:Colossus:day:control:arcade:5:none:false"
+    },
+    {
+      "index": 70,
+      "startTimeUnixSeconds": 126000,
+      "map": "Stoneforest",
+      "variant": "day",
+      "mode": "deathmatch",
+      "eventId": "generated-event:Stoneforest:day:deathmatch:arcade:5:none:false"
+    },
+    {
+      "index": 71,
+      "startTimeUnixSeconds": 127800,
+      "map": "Volcano",
+      "variant": "day",
+      "mode": "prioritytarget",
+      "eventId": "generated-event:Volcano:day:prioritytarget:arcade:5:none:false"
+    },
+    {
+      "index": 72,
+      "startTimeUnixSeconds": 129600,
+      "map": "Canyon",
+      "variant": "day",
+      "mode": "deathmatch",
+      "eventId": "generated-event:Canyon:day:deathmatch:arcade:5:none:false"
+    },
+    {
+      "index": 73,
+      "startTimeUnixSeconds": 131400,
+      "map": "Seastacks",
+      "variant": "day",
+      "mode": "control",
+      "eventId": "generated-event:Seastacks:day:control:arcade:5:none:false"
+    },
+    {
+      "index": 74,
+      "startTimeUnixSeconds": 133200,
+      "map": "Colossus",
+      "variant": "day",
+      "mode": "deathmatch",
+      "eventId": "generated-event:Colossus:day:deathmatch:arcade:5:none:false"
+    },
+    {
+      "index": 75,
+      "startTimeUnixSeconds": 135000,
+      "map": "Arctic",
+      "variant": "day",
+      "mode": "prioritytarget",
+      "eventId": "generated-event:Arctic:day:prioritytarget:arcade:5:none:false"
+    },
+    {
+      "index": 76,
+      "startTimeUnixSeconds": 136800,
+      "map": "Countdown",
+      "variant": "day",
+      "mode": "deathmatch",
+      "eventId": "generated-event:Countdown:day:deathmatch:arcade:5:none:false"
+    },
+    {
+      "index": 77,
+      "startTimeUnixSeconds": 138600,
+      "map": "Stoneforest",
+      "variant": "day",
+      "mode": "control",
+      "eventId": "generated-event:Stoneforest:day:control:arcade:5:none:false"
+    },
+    {
+      "index": 78,
+      "startTimeUnixSeconds": 140400,
+      "map": "Volcano",
+      "variant": "day",
+      "mode": "deathmatch",
+      "eventId": "generated-event:Volcano:day:deathmatch:arcade:5:none:false"
+    },
+    {
+      "index": 79,
+      "startTimeUnixSeconds": 142200,
+      "map": "Colossus",
+      "variant": "day",
+      "mode": "prioritytarget",
+      "eventId": "generated-event:Colossus:day:prioritytarget:arcade:5:none:false"
+    },
+    {
+      "index": 80,
+      "startTimeUnixSeconds": 144000,
+      "map": "Seastacks",
+      "variant": "day",
+      "mode": "deathmatch",
+      "eventId": "generated-event:Seastacks:day:deathmatch:arcade:5:none:false"
+    },
+    {
+      "index": 81,
+      "startTimeUnixSeconds": 145800,
+      "map": "Canyon",
+      "variant": "day",
+      "mode": "control",
+      "eventId": "generated-event:Canyon:day:control:arcade:5:none:false"
+    },
+    {
+      "index": 82,
+      "startTimeUnixSeconds": 147600,
+      "map": "Arctic",
+      "variant": "snow",
+      "mode": "deathmatch",
+      "eventId": "generated-event:Arctic:snow:deathmatch:arcade:5:none:false"
+    },
+    {
+      "index": 83,
+      "startTimeUnixSeconds": 149400,
+      "map": "Stoneforest",
+      "variant": "day",
+      "mode": "prioritytarget",
+      "eventId": "generated-event:Stoneforest:day:prioritytarget:arcade:5:none:false"
+    },
+    {
+      "index": 84,
+      "startTimeUnixSeconds": 151200,
+      "map": "Countdown",
+      "variant": "day",
+      "mode": "deathmatch",
+      "eventId": "generated-event:Countdown:day:deathmatch:arcade:5:none:false"
+    },
+    {
+      "index": 85,
+      "startTimeUnixSeconds": 153000,
+      "map": "Seastacks",
+      "variant": "day",
+      "mode": "control",
+      "eventId": "generated-event:Seastacks:day:control:arcade:5:none:false"
+    },
+    {
+      "index": 86,
+      "startTimeUnixSeconds": 154800,
+      "map": "Colossus",
+      "variant": "day",
+      "mode": "deathmatch",
+      "eventId": "generated-event:Colossus:day:deathmatch:arcade:5:none:false"
+    },
+    {
+      "index": 87,
+      "startTimeUnixSeconds": 156600,
+      "map": "Arctic",
+      "variant": "day",
+      "mode": "prioritytarget",
+      "eventId": "generated-event:Arctic:day:prioritytarget:arcade:5:none:false"
+    },
+    {
+      "index": 88,
+      "startTimeUnixSeconds": 158400,
+      "map": "Volcano",
+      "variant": "day",
+      "mode": "deathmatch",
+      "eventId": "generated-event:Volcano:day:deathmatch:arcade:5:none:false"
+    },
+    {
+      "index": 89,
+      "startTimeUnixSeconds": 160200,
+      "map": "Canyon",
+      "variant": "day",
+      "mode": "control",
+      "eventId": "generated-event:Canyon:day:control:arcade:5:none:false"
+    },
+    {
+      "index": 90,
+      "startTimeUnixSeconds": 162000,
+      "map": "Stoneforest",
+      "variant": "day",
+      "mode": "deathmatch",
+      "eventId": "generated-event:Stoneforest:day:deathmatch:arcade:5:none:false"
+    },
+    {
+      "index": 91,
+      "startTimeUnixSeconds": 163800,
+      "map": "Colossus",
+      "variant": "day",
+      "mode": "prioritytarget",
+      "eventId": "generated-event:Colossus:day:prioritytarget:arcade:5:none:false"
+    },
+    {
+      "index": 92,
+      "startTimeUnixSeconds": 165600,
+      "map": "Canyon",
+      "variant": "day",
+      "mode": "deathmatch",
+      "eventId": "generated-event:Canyon:day:deathmatch:arcade:5:none:false"
+    },
+    {
+      "index": 93,
+      "startTimeUnixSeconds": 167400,
+      "map": "Countdown",
+      "variant": "day",
+      "mode": "control",
+      "eventId": "generated-event:Countdown:day:control:arcade:5:none:false"
+    },
+    {
+      "index": 94,
+      "startTimeUnixSeconds": 169200,
+      "map": "Volcano",
+      "variant": "day",
+      "mode": "deathmatch",
+      "eventId": "generated-event:Volcano:day:deathmatch:arcade:5:none:false"
+    },
+    {
+      "index": 95,
+      "startTimeUnixSeconds": 171000,
+      "map": "Arctic",
+      "variant": "day",
+      "mode": "prioritytarget",
+      "eventId": "generated-event:Arctic:day:prioritytarget:arcade:5:none:false"
+    },
+    {
+      "index": 96,
+      "startTimeUnixSeconds": 172800,
+      "map": "Seastacks",
+      "variant": "day",
+      "mode": "deathmatch",
+      "eventId": "generated-event:Seastacks:day:deathmatch:arcade:5:none:false"
+    },
+    {
+      "index": 97,
+      "startTimeUnixSeconds": 174600,
+      "map": "Volcano",
+      "variant": "day",
+      "mode": "control",
+      "eventId": "generated-event:Volcano:day:control:arcade:5:none:false"
+    },
+    {
+      "index": 98,
+      "startTimeUnixSeconds": 176400,
+      "map": "Stoneforest",
+      "variant": "day",
+      "mode": "deathmatch",
+      "eventId": "generated-event:Stoneforest:day:deathmatch:arcade:5:none:false"
+    },
+    {
+      "index": 99,
+      "startTimeUnixSeconds": 178200,
+      "map": "Canyon",
+      "variant": "day",
+      "mode": "prioritytarget",
+      "eventId": "generated-event:Canyon:day:prioritytarget:arcade:5:none:false"
+    },
+    {
+      "index": 100,
+      "startTimeUnixSeconds": 180000,
+      "map": "Colossus",
+      "variant": "day",
+      "mode": "deathmatch",
+      "eventId": "generated-event:Colossus:day:deathmatch:arcade:5:none:false"
+    },
+    {
+      "index": 101,
+      "startTimeUnixSeconds": 181800,
+      "map": "Countdown",
+      "variant": "day",
+      "mode": "control",
+      "eventId": "generated-event:Countdown:day:control:arcade:5:none:false"
+    },
+    {
+      "index": 102,
+      "startTimeUnixSeconds": 183600,
+      "map": "Arctic",
+      "variant": "day",
+      "mode": "deathmatch",
+      "eventId": "generated-event:Arctic:day:deathmatch:arcade:5:none:false"
+    },
+    {
+      "index": 103,
+      "startTimeUnixSeconds": 185400,
+      "map": "Volcano",
+      "variant": "day",
+      "mode": "prioritytarget",
+      "eventId": "generated-event:Volcano:day:prioritytarget:arcade:5:none:false"
+    },
+    {
+      "index": 104,
+      "startTimeUnixSeconds": 187200,
+      "map": "Seastacks",
+      "variant": "day",
+      "mode": "deathmatch",
+      "eventId": "generated-event:Seastacks:day:deathmatch:arcade:5:none:false"
+    },
+    {
+      "index": 105,
+      "startTimeUnixSeconds": 189000,
+      "map": "Colossus",
+      "variant": "day",
+      "mode": "control",
+      "eventId": "generated-event:Colossus:day:control:arcade:5:none:false"
+    },
+    {
+      "index": 106,
+      "startTimeUnixSeconds": 190800,
+      "map": "Canyon",
+      "variant": "sunrise",
+      "mode": "deathmatch",
+      "eventId": "generated-event:Canyon:sunrise:deathmatch:arcade:5:none:false"
+    },
+    {
+      "index": 107,
+      "startTimeUnixSeconds": 192600,
+      "map": "Arctic",
+      "variant": "day",
+      "mode": "prioritytarget",
+      "eventId": "generated-event:Arctic:day:prioritytarget:arcade:5:none:false"
+    },
+    {
+      "index": 108,
+      "startTimeUnixSeconds": 194400,
+      "map": "Stoneforest",
+      "variant": "day",
+      "mode": "deathmatch",
+      "eventId": "generated-event:Stoneforest:day:deathmatch:arcade:5:none:false"
+    },
+    {
+      "index": 109,
+      "startTimeUnixSeconds": 196200,
+      "map": "Countdown",
+      "variant": "day",
+      "mode": "control",
+      "eventId": "generated-event:Countdown:day:control:arcade:5:none:false"
+    },
+    {
+      "index": 110,
+      "startTimeUnixSeconds": 198000,
+      "map": "Seastacks",
+      "variant": "day",
+      "mode": "deathmatch",
+      "eventId": "generated-event:Seastacks:day:deathmatch:arcade:5:none:false"
+    },
+    {
+      "index": 111,
+      "startTimeUnixSeconds": 199800,
+      "map": "Volcano",
+      "variant": "day",
+      "mode": "prioritytarget",
+      "eventId": "generated-event:Volcano:day:prioritytarget:arcade:5:none:false"
+    },
+    {
+      "index": 112,
+      "startTimeUnixSeconds": 201600,
+      "map": "Canyon",
+      "variant": "sunrise",
+      "mode": "deathmatch",
+      "eventId": "generated-event:Canyon:sunrise:deathmatch:arcade:5:none:false"
+    },
+    {
+      "index": 113,
+      "startTimeUnixSeconds": 203400,
+      "map": "Colossus",
+      "variant": "day",
+      "mode": "control",
+      "eventId": "generated-event:Colossus:day:control:arcade:5:none:false"
+    },
+    {
+      "index": 114,
+      "startTimeUnixSeconds": 205200,
+      "map": "Stoneforest",
+      "variant": "day",
+      "mode": "deathmatch",
+      "eventId": "generated-event:Stoneforest:day:deathmatch:arcade:5:none:false"
+    },
+    {
+      "index": 115,
+      "startTimeUnixSeconds": 207000,
+      "map": "Arctic",
+      "variant": "snow",
+      "mode": "prioritytarget",
+      "eventId": "generated-event:Arctic:snow:prioritytarget:arcade:5:none:false"
+    },
+    {
+      "index": 116,
+      "startTimeUnixSeconds": 208800,
+      "map": "Canyon",
+      "variant": "day",
+      "mode": "deathmatch",
+      "eventId": "generated-event:Canyon:day:deathmatch:arcade:5:none:false"
+    },
+    {
+      "index": 117,
+      "startTimeUnixSeconds": 210600,
+      "map": "Seastacks",
+      "variant": "day",
+      "mode": "control",
+      "eventId": "generated-event:Seastacks:day:control:arcade:5:none:false"
+    },
+    {
+      "index": 118,
+      "startTimeUnixSeconds": 212400,
+      "map": "Countdown",
+      "variant": "day",
+      "mode": "deathmatch",
+      "eventId": "generated-event:Countdown:day:deathmatch:arcade:5:none:false"
+    },
+    {
+      "index": 119,
+      "startTimeUnixSeconds": 214200,
+      "map": "Stoneforest",
+      "variant": "day",
+      "mode": "prioritytarget",
+      "eventId": "generated-event:Stoneforest:day:prioritytarget:arcade:5:none:false"
+    },
+    {
+      "index": 120,
+      "startTimeUnixSeconds": 216000,
+      "map": "Volcano",
+      "variant": "day",
+      "mode": "deathmatch",
+      "eventId": "generated-event:Volcano:day:deathmatch:arcade:5:none:false"
+    },
+    {
+      "index": 121,
+      "startTimeUnixSeconds": 217800,
+      "map": "Canyon",
+      "variant": "sunrise",
+      "mode": "control",
+      "eventId": "generated-event:Canyon:sunrise:control:arcade:5:none:false"
+    },
+    {
+      "index": 122,
+      "startTimeUnixSeconds": 219600,
+      "map": "Arctic",
+      "variant": "day",
+      "mode": "deathmatch",
+      "eventId": "generated-event:Arctic:day:deathmatch:arcade:5:none:false"
+    },
+    {
+      "index": 123,
+      "startTimeUnixSeconds": 221400,
+      "map": "Colossus",
+      "variant": "day",
+      "mode": "prioritytarget",
+      "eventId": "generated-event:Colossus:day:prioritytarget:arcade:5:none:false"
+    },
+    {
+      "index": 124,
+      "startTimeUnixSeconds": 223200,
+      "map": "Seastacks",
+      "variant": "day",
+      "mode": "deathmatch",
+      "eventId": "generated-event:Seastacks:day:deathmatch:arcade:5:none:false"
+    },
+    {
+      "index": 125,
+      "startTimeUnixSeconds": 225000,
+      "map": "Countdown",
+      "variant": "day",
+      "mode": "control",
+      "eventId": "generated-event:Countdown:day:control:arcade:5:none:false"
+    },
+    {
+      "index": 126,
+      "startTimeUnixSeconds": 226800,
+      "map": "Stoneforest",
+      "variant": "day",
+      "mode": "deathmatch",
+      "eventId": "generated-event:Stoneforest:day:deathmatch:arcade:5:none:false"
+    },
+    {
+      "index": 127,
+      "startTimeUnixSeconds": 228600,
+      "map": "Volcano",
+      "variant": "day",
+      "mode": "prioritytarget",
+      "eventId": "generated-event:Volcano:day:prioritytarget:arcade:5:none:false"
+    },
+    {
+      "index": 128,
+      "startTimeUnixSeconds": 230400,
+      "map": "Canyon",
+      "variant": "day",
+      "mode": "deathmatch",
+      "eventId": "generated-event:Canyon:day:deathmatch:arcade:5:none:false"
+    },
+    {
+      "index": 129,
+      "startTimeUnixSeconds": 232200,
+      "map": "Colossus",
+      "variant": "day",
+      "mode": "control",
+      "eventId": "generated-event:Colossus:day:control:arcade:5:none:false"
+    },
+    {
+      "index": 130,
+      "startTimeUnixSeconds": 234000,
+      "map": "Arctic",
+      "variant": "snow",
+      "mode": "deathmatch",
+      "eventId": "generated-event:Arctic:snow:deathmatch:arcade:5:none:false"
+    },
+    {
+      "index": 131,
+      "startTimeUnixSeconds": 235800,
+      "map": "Stoneforest",
+      "variant": "day",
+      "mode": "prioritytarget",
+      "eventId": "generated-event:Stoneforest:day:prioritytarget:arcade:5:none:false"
+    },
+    {
+      "index": 132,
+      "startTimeUnixSeconds": 237600,
+      "map": "Seastacks",
+      "variant": "day",
+      "mode": "deathmatch",
+      "eventId": "generated-event:Seastacks:day:deathmatch:arcade:5:none:false"
+    },
+    {
+      "index": 133,
+      "startTimeUnixSeconds": 239400,
+      "map": "Countdown",
+      "variant": "day",
+      "mode": "control",
+      "eventId": "generated-event:Countdown:day:control:arcade:5:none:false"
+    },
+    {
+      "index": 134,
+      "startTimeUnixSeconds": 241200,
+      "map": "Canyon",
+      "variant": "day",
+      "mode": "deathmatch",
+      "eventId": "generated-event:Canyon:day:deathmatch:arcade:5:none:false"
+    },
+    {
+      "index": 135,
+      "startTimeUnixSeconds": 243000,
+      "map": "Volcano",
+      "variant": "day",
+      "mode": "prioritytarget",
+      "eventId": "generated-event:Volcano:day:prioritytarget:arcade:5:none:false"
+    },
+    {
+      "index": 136,
+      "startTimeUnixSeconds": 244800,
+      "map": "Seastacks",
+      "variant": "day",
+      "mode": "deathmatch",
+      "eventId": "generated-event:Seastacks:day:deathmatch:arcade:5:none:false"
+    },
+    {
+      "index": 137,
+      "startTimeUnixSeconds": 246600,
+      "map": "Colossus",
+      "variant": "day",
+      "mode": "control",
+      "eventId": "generated-event:Colossus:day:control:arcade:5:none:false"
+    },
+    {
+      "index": 138,
+      "startTimeUnixSeconds": 248400,
+      "map": "Canyon",
+      "variant": "day",
+      "mode": "deathmatch",
+      "eventId": "generated-event:Canyon:day:deathmatch:arcade:5:none:false"
+    },
+    {
+      "index": 139,
+      "startTimeUnixSeconds": 250200,
+      "map": "Arctic",
+      "variant": "snow",
+      "mode": "prioritytarget",
+      "eventId": "generated-event:Arctic:snow:prioritytarget:arcade:5:none:false"
+    },
+    {
+      "index": 140,
+      "startTimeUnixSeconds": 252000,
+      "map": "Seastacks",
+      "variant": "day",
+      "mode": "deathmatch",
+      "eventId": "generated-event:Seastacks:day:deathmatch:arcade:5:none:false"
+    },
+    {
+      "index": 141,
+      "startTimeUnixSeconds": 253800,
+      "map": "Countdown",
+      "variant": "day",
+      "mode": "control",
+      "eventId": "generated-event:Countdown:day:control:arcade:5:none:false"
+    },
+    {
+      "index": 142,
+      "startTimeUnixSeconds": 255600,
+      "map": "Colossus",
+      "variant": "day",
+      "mode": "deathmatch",
+      "eventId": "generated-event:Colossus:day:deathmatch:arcade:5:none:false"
+    },
+    {
+      "index": 143,
+      "startTimeUnixSeconds": 257400,
+      "map": "Stoneforest",
+      "variant": "day",
+      "mode": "prioritytarget",
+      "eventId": "generated-event:Stoneforest:day:prioritytarget:arcade:5:none:false"
+    },
+    {
+      "index": 144,
+      "startTimeUnixSeconds": 259200,
+      "map": "Volcano",
+      "variant": "day",
+      "mode": "deathmatch",
+      "eventId": "generated-event:Volcano:day:deathmatch:arcade:5:none:false"
+    },
+    {
+      "index": 145,
+      "startTimeUnixSeconds": 261000,
+      "map": "Canyon",
+      "variant": "sunrise",
+      "mode": "control",
+      "eventId": "generated-event:Canyon:sunrise:control:arcade:5:none:false"
+    },
+    {
+      "index": 146,
+      "startTimeUnixSeconds": 262800,
+      "map": "Arctic",
+      "variant": "day",
+      "mode": "deathmatch",
+      "eventId": "generated-event:Arctic:day:deathmatch:arcade:5:none:false"
+    },
+    {
+      "index": 147,
+      "startTimeUnixSeconds": 264600,
+      "map": "Colossus",
+      "variant": "day",
+      "mode": "prioritytarget",
+      "eventId": "generated-event:Colossus:day:prioritytarget:arcade:5:none:false"
+    },
+    {
+      "index": 148,
+      "startTimeUnixSeconds": 266400,
+      "map": "Countdown",
+      "variant": "day",
+      "mode": "deathmatch",
+      "eventId": "generated-event:Countdown:day:deathmatch:arcade:5:none:false"
+    },
+    {
+      "index": 149,
+      "startTimeUnixSeconds": 268200,
+      "map": "Seastacks",
+      "variant": "day",
+      "mode": "control",
+      "eventId": "generated-event:Seastacks:day:control:arcade:5:none:false"
+    },
+    {
+      "index": 150,
+      "startTimeUnixSeconds": 270000,
+      "map": "Stoneforest",
+      "variant": "day",
+      "mode": "deathmatch",
+      "eventId": "generated-event:Stoneforest:day:deathmatch:arcade:5:none:false"
+    },
+    {
+      "index": 151,
+      "startTimeUnixSeconds": 271800,
+      "map": "Volcano",
+      "variant": "day",
+      "mode": "prioritytarget",
+      "eventId": "generated-event:Volcano:day:prioritytarget:arcade:5:none:false"
+    },
+    {
+      "index": 152,
+      "startTimeUnixSeconds": 273600,
+      "map": "Colossus",
+      "variant": "day",
+      "mode": "deathmatch",
+      "eventId": "generated-event:Colossus:day:deathmatch:arcade:5:none:false"
+    },
+    {
+      "index": 153,
+      "startTimeUnixSeconds": 275400,
+      "map": "Arctic",
+      "variant": "day",
+      "mode": "control",
+      "eventId": "generated-event:Arctic:day:control:arcade:5:none:false"
+    },
+    {
+      "index": 154,
+      "startTimeUnixSeconds": 277200,
+      "map": "Canyon",
+      "variant": "sunrise",
+      "mode": "deathmatch",
+      "eventId": "generated-event:Canyon:sunrise:deathmatch:arcade:5:none:false"
+    },
+    {
+      "index": 155,
+      "startTimeUnixSeconds": 279000,
+      "map": "Stoneforest",
+      "variant": "day",
+      "mode": "prioritytarget",
+      "eventId": "generated-event:Stoneforest:day:prioritytarget:arcade:5:none:false"
+    },
+    {
+      "index": 156,
+      "startTimeUnixSeconds": 280800,
+      "map": "Countdown",
+      "variant": "day",
+      "mode": "deathmatch",
+      "eventId": "generated-event:Countdown:day:deathmatch:arcade:5:none:false"
+    },
+    {
+      "index": 157,
+      "startTimeUnixSeconds": 282600,
+      "map": "Seastacks",
+      "variant": "day",
+      "mode": "control",
+      "eventId": "generated-event:Seastacks:day:control:arcade:5:none:false"
+    },
+    {
+      "index": 158,
+      "startTimeUnixSeconds": 284400,
+      "map": "Canyon",
+      "variant": "day",
+      "mode": "deathmatch",
+      "eventId": "generated-event:Canyon:day:deathmatch:arcade:5:none:false"
+    },
+    {
+      "index": 159,
+      "startTimeUnixSeconds": 286200,
+      "map": "Volcano",
+      "variant": "day",
+      "mode": "prioritytarget",
+      "eventId": "generated-event:Volcano:day:prioritytarget:arcade:5:none:false"
+    },
+    {
+      "index": 160,
+      "startTimeUnixSeconds": 288000,
+      "map": "Arctic",
+      "variant": "snow",
+      "mode": "deathmatch",
+      "eventId": "generated-event:Arctic:snow:deathmatch:arcade:5:none:false"
+    },
+    {
+      "index": 161,
+      "startTimeUnixSeconds": 289800,
+      "map": "Countdown",
+      "variant": "day",
+      "mode": "control",
+      "eventId": "generated-event:Countdown:day:control:arcade:5:none:false"
+    },
+    {
+      "index": 162,
+      "startTimeUnixSeconds": 291600,
+      "map": "Colossus",
+      "variant": "day",
+      "mode": "deathmatch",
+      "eventId": "generated-event:Colossus:day:deathmatch:arcade:5:none:false"
+    },
+    {
+      "index": 163,
+      "startTimeUnixSeconds": 293400,
+      "map": "Canyon",
+      "variant": "sunrise",
+      "mode": "prioritytarget",
+      "eventId": "generated-event:Canyon:sunrise:prioritytarget:arcade:5:none:false"
+    },
+    {
+      "index": 164,
+      "startTimeUnixSeconds": 295200,
+      "map": "Seastacks",
+      "variant": "day",
+      "mode": "deathmatch",
+      "eventId": "generated-event:Seastacks:day:deathmatch:arcade:5:none:false"
+    },
+    {
+      "index": 165,
+      "startTimeUnixSeconds": 297000,
+      "map": "Stoneforest",
+      "variant": "day",
+      "mode": "control",
+      "eventId": "generated-event:Stoneforest:day:control:arcade:5:none:false"
+    },
+    {
+      "index": 166,
+      "startTimeUnixSeconds": 298800,
+      "map": "Countdown",
+      "variant": "day",
+      "mode": "deathmatch",
+      "eventId": "generated-event:Countdown:day:deathmatch:arcade:5:none:false"
+    },
+    {
+      "index": 167,
+      "startTimeUnixSeconds": 300600,
+      "map": "Volcano",
+      "variant": "day",
+      "mode": "prioritytarget",
+      "eventId": "generated-event:Volcano:day:prioritytarget:arcade:5:none:false"
+    },
+    {
+      "index": 168,
+      "startTimeUnixSeconds": 302400,
+      "map": "Colossus",
+      "variant": "day",
+      "mode": "deathmatch",
+      "eventId": "generated-event:Colossus:day:deathmatch:arcade:5:none:false"
+    },
+    {
+      "index": 169,
+      "startTimeUnixSeconds": 304200,
+      "map": "Arctic",
+      "variant": "snow",
+      "mode": "control",
+      "eventId": "generated-event:Arctic:snow:control:arcade:5:none:false"
+    },
+    {
+      "index": 170,
+      "startTimeUnixSeconds": 306000,
+      "map": "Canyon",
+      "variant": "day",
+      "mode": "deathmatch",
+      "eventId": "generated-event:Canyon:day:deathmatch:arcade:5:none:false"
+    },
+    {
+      "index": 171,
+      "startTimeUnixSeconds": 307800,
+      "map": "Stoneforest",
+      "variant": "day",
+      "mode": "prioritytarget",
+      "eventId": "generated-event:Stoneforest:day:prioritytarget:arcade:5:none:false"
+    },
+    {
+      "index": 172,
+      "startTimeUnixSeconds": 309600,
+      "map": "Seastacks",
+      "variant": "day",
+      "mode": "deathmatch",
+      "eventId": "generated-event:Seastacks:day:deathmatch:arcade:5:none:false"
+    },
+    {
+      "index": 173,
+      "startTimeUnixSeconds": 311400,
+      "map": "Colossus",
+      "variant": "day",
+      "mode": "control",
+      "eventId": "generated-event:Colossus:day:control:arcade:5:none:false"
+    },
+    {
+      "index": 174,
+      "startTimeUnixSeconds": 313200,
+      "map": "Countdown",
+      "variant": "day",
+      "mode": "deathmatch",
+      "eventId": "generated-event:Countdown:day:deathmatch:arcade:5:none:false"
+    },
+    {
+      "index": 175,
+      "startTimeUnixSeconds": 315000,
+      "map": "Volcano",
+      "variant": "day",
+      "mode": "prioritytarget",
+      "eventId": "generated-event:Volcano:day:prioritytarget:arcade:5:none:false"
+    },
+    {
+      "index": 176,
+      "startTimeUnixSeconds": 316800,
+      "map": "Seastacks",
+      "variant": "day",
+      "mode": "deathmatch",
+      "eventId": "generated-event:Seastacks:day:deathmatch:arcade:5:none:false"
+    },
+    {
+      "index": 177,
+      "startTimeUnixSeconds": 318600,
+      "map": "Canyon",
+      "variant": "day",
+      "mode": "control",
+      "eventId": "generated-event:Canyon:day:control:arcade:5:none:false"
+    },
+    {
+      "index": 178,
+      "startTimeUnixSeconds": 320400,
+      "map": "Colossus",
+      "variant": "day",
+      "mode": "deathmatch",
+      "eventId": "generated-event:Colossus:day:deathmatch:arcade:5:none:false"
+    },
+    {
+      "index": 179,
+      "startTimeUnixSeconds": 322200,
+      "map": "Arctic",
+      "variant": "day",
+      "mode": "prioritytarget",
+      "eventId": "generated-event:Arctic:day:prioritytarget:arcade:5:none:false"
+    },
+    {
+      "index": 180,
+      "startTimeUnixSeconds": 324000,
+      "map": "Seastacks",
+      "variant": "day",
+      "mode": "deathmatch",
+      "eventId": "generated-event:Seastacks:day:deathmatch:arcade:5:none:false"
+    },
+    {
+      "index": 181,
+      "startTimeUnixSeconds": 325800,
+      "map": "Countdown",
+      "variant": "day",
+      "mode": "control",
+      "eventId": "generated-event:Countdown:day:control:arcade:5:none:false"
+    },
+    {
+      "index": 182,
+      "startTimeUnixSeconds": 327600,
+      "map": "Colossus",
+      "variant": "day",
+      "mode": "deathmatch",
+      "eventId": "generated-event:Colossus:day:deathmatch:arcade:5:none:false"
+    },
+    {
+      "index": 183,
+      "startTimeUnixSeconds": 329400,
+      "map": "Stoneforest",
+      "variant": "day",
+      "mode": "prioritytarget",
+      "eventId": "generated-event:Stoneforest:day:prioritytarget:arcade:5:none:false"
+    },
+    {
+      "index": 184,
+      "startTimeUnixSeconds": 331200,
+      "map": "Canyon",
+      "variant": "sunrise",
+      "mode": "deathmatch",
+      "eventId": "generated-event:Canyon:sunrise:deathmatch:arcade:5:none:false"
+    },
+    {
+      "index": 185,
+      "startTimeUnixSeconds": 333000,
+      "map": "Volcano",
+      "variant": "day",
+      "mode": "control",
+      "eventId": "generated-event:Volcano:day:control:arcade:5:none:false"
+    },
+    {
+      "index": 186,
+      "startTimeUnixSeconds": 334800,
+      "map": "Seastacks",
+      "variant": "day",
+      "mode": "deathmatch",
+      "eventId": "generated-event:Seastacks:day:deathmatch:arcade:5:none:false"
+    },
+    {
+      "index": 187,
+      "startTimeUnixSeconds": 336600,
+      "map": "Arctic",
+      "variant": "snow",
+      "mode": "prioritytarget",
+      "eventId": "generated-event:Arctic:snow:prioritytarget:arcade:5:none:false"
+    },
+    {
+      "index": 188,
+      "startTimeUnixSeconds": 338400,
+      "map": "Countdown",
+      "variant": "day",
+      "mode": "deathmatch",
+      "eventId": "generated-event:Countdown:day:deathmatch:arcade:5:none:false"
+    },
+    {
+      "index": 189,
+      "startTimeUnixSeconds": 340200,
+      "map": "Colossus",
+      "variant": "day",
+      "mode": "control",
+      "eventId": "generated-event:Colossus:day:control:arcade:5:none:false"
+    },
+    {
+      "index": 190,
+      "startTimeUnixSeconds": 342000,
+      "map": "Canyon",
+      "variant": "sunrise",
+      "mode": "deathmatch",
+      "eventId": "generated-event:Canyon:sunrise:deathmatch:arcade:5:none:false"
+    },
+    {
+      "index": 191,
+      "startTimeUnixSeconds": 343800,
+      "map": "Volcano",
+      "variant": "day",
+      "mode": "prioritytarget",
+      "eventId": "generated-event:Volcano:day:prioritytarget:arcade:5:none:false"
+    },
+    {
+      "index": 192,
+      "startTimeUnixSeconds": 345600,
+      "map": "Stoneforest",
+      "variant": "day",
+      "mode": "deathmatch",
+      "eventId": "generated-event:Stoneforest:day:deathmatch:arcade:5:none:false"
+    },
+    {
+      "index": 193,
+      "startTimeUnixSeconds": 347400,
+      "map": "Seastacks",
+      "variant": "day",
+      "mode": "control",
+      "eventId": "generated-event:Seastacks:day:control:arcade:5:none:false"
+    },
+    {
+      "index": 194,
+      "startTimeUnixSeconds": 349200,
+      "map": "Arctic",
+      "variant": "day",
+      "mode": "deathmatch",
+      "eventId": "generated-event:Arctic:day:deathmatch:arcade:5:none:false"
+    },
+    {
+      "index": 195,
+      "startTimeUnixSeconds": 351000,
+      "map": "Colossus",
+      "variant": "day",
+      "mode": "prioritytarget",
+      "eventId": "generated-event:Colossus:day:prioritytarget:arcade:5:none:false"
+    },
+    {
+      "index": 196,
+      "startTimeUnixSeconds": 352800,
+      "map": "Countdown",
+      "variant": "day",
+      "mode": "deathmatch",
+      "eventId": "generated-event:Countdown:day:deathmatch:arcade:5:none:false"
+    },
+    {
+      "index": 197,
+      "startTimeUnixSeconds": 354600,
+      "map": "Seastacks",
+      "variant": "day",
+      "mode": "control",
+      "eventId": "generated-event:Seastacks:day:control:arcade:5:none:false"
+    },
+    {
+      "index": 198,
+      "startTimeUnixSeconds": 356400,
+      "map": "Canyon",
+      "variant": "day",
+      "mode": "deathmatch",
+      "eventId": "generated-event:Canyon:day:deathmatch:arcade:5:none:false"
+    },
+    {
+      "index": 199,
+      "startTimeUnixSeconds": 358200,
+      "map": "Volcano",
+      "variant": "day",
+      "mode": "prioritytarget",
+      "eventId": "generated-event:Volcano:day:prioritytarget:arcade:5:none:false"
+    },
+    {
+      "index": 200,
+      "startTimeUnixSeconds": 360000,
+      "map": "Colossus",
+      "variant": "day",
+      "mode": "deathmatch",
+      "eventId": "generated-event:Colossus:day:deathmatch:arcade:5:none:false"
+    },
+    {
+      "index": 201,
+      "startTimeUnixSeconds": 361800,
+      "map": "Stoneforest",
+      "variant": "day",
+      "mode": "control",
+      "eventId": "generated-event:Stoneforest:day:control:arcade:5:none:false"
+    },
+    {
+      "index": 202,
+      "startTimeUnixSeconds": 363600,
+      "map": "Arctic",
+      "variant": "snow",
+      "mode": "deathmatch",
+      "eventId": "generated-event:Arctic:snow:deathmatch:arcade:5:none:false"
+    },
+    {
+      "index": 203,
+      "startTimeUnixSeconds": 365400,
+      "map": "Canyon",
+      "variant": "day",
+      "mode": "prioritytarget",
+      "eventId": "generated-event:Canyon:day:prioritytarget:arcade:5:none:false"
+    },
+    {
+      "index": 204,
+      "startTimeUnixSeconds": 367200,
+      "map": "Countdown",
+      "variant": "day",
+      "mode": "deathmatch",
+      "eventId": "generated-event:Countdown:day:deathmatch:arcade:5:none:false"
+    },
+    {
+      "index": 205,
+      "startTimeUnixSeconds": 369000,
+      "map": "Seastacks",
+      "variant": "day",
+      "mode": "control",
+      "eventId": "generated-event:Seastacks:day:control:arcade:5:none:false"
+    },
+    {
+      "index": 206,
+      "startTimeUnixSeconds": 370800,
+      "map": "Colossus",
+      "variant": "day",
+      "mode": "deathmatch",
+      "eventId": "generated-event:Colossus:day:deathmatch:arcade:5:none:false"
+    },
+    {
+      "index": 207,
+      "startTimeUnixSeconds": 372600,
+      "map": "Volcano",
+      "variant": "day",
+      "mode": "prioritytarget",
+      "eventId": "generated-event:Volcano:day:prioritytarget:arcade:5:none:false"
+    },
+    {
+      "index": 208,
+      "startTimeUnixSeconds": 374400,
+      "map": "Arctic",
+      "variant": "snow",
+      "mode": "deathmatch",
+      "eventId": "generated-event:Arctic:snow:deathmatch:arcade:5:none:false"
+    },
+    {
+      "index": 209,
+      "startTimeUnixSeconds": 376200,
+      "map": "Seastacks",
+      "variant": "day",
+      "mode": "control",
+      "eventId": "generated-event:Seastacks:day:control:arcade:5:none:false"
+    },
+    {
+      "index": 210,
+      "startTimeUnixSeconds": 378000,
+      "map": "Canyon",
+      "variant": "day",
+      "mode": "deathmatch",
+      "eventId": "generated-event:Canyon:day:deathmatch:arcade:5:none:false"
+    },
+    {
+      "index": 211,
+      "startTimeUnixSeconds": 379800,
+      "map": "Volcano",
+      "variant": "day",
+      "mode": "prioritytarget",
+      "eventId": "generated-event:Volcano:day:prioritytarget:arcade:5:none:false"
+    },
+    {
+      "index": 212,
+      "startTimeUnixSeconds": 381600,
+      "map": "Seastacks",
+      "variant": "day",
+      "mode": "deathmatch",
+      "eventId": "generated-event:Seastacks:day:deathmatch:arcade:5:none:false"
+    },
+    {
+      "index": 213,
+      "startTimeUnixSeconds": 383400,
+      "map": "Colossus",
+      "variant": "day",
+      "mode": "control",
+      "eventId": "generated-event:Colossus:day:control:arcade:5:none:false"
+    },
+    {
+      "index": 214,
+      "startTimeUnixSeconds": 385200,
+      "map": "Countdown",
+      "variant": "day",
+      "mode": "deathmatch",
+      "eventId": "generated-event:Countdown:day:deathmatch:arcade:5:none:false"
+    },
+    {
+      "index": 215,
+      "startTimeUnixSeconds": 387000,
+      "map": "Stoneforest",
+      "variant": "day",
+      "mode": "prioritytarget",
+      "eventId": "generated-event:Stoneforest:day:prioritytarget:arcade:5:none:false"
+    },
+    {
+      "index": 216,
+      "startTimeUnixSeconds": 388800,
+      "map": "Arctic",
+      "variant": "day",
+      "mode": "deathmatch",
+      "eventId": "generated-event:Arctic:day:deathmatch:arcade:5:none:false"
+    },
+    {
+      "index": 217,
+      "startTimeUnixSeconds": 390600,
+      "map": "Canyon",
+      "variant": "sunrise",
+      "mode": "control",
+      "eventId": "generated-event:Canyon:sunrise:control:arcade:5:none:false"
+    },
+    {
+      "index": 218,
+      "startTimeUnixSeconds": 392400,
+      "map": "Colossus",
+      "variant": "day",
+      "mode": "deathmatch",
+      "eventId": "generated-event:Colossus:day:deathmatch:arcade:5:none:false"
+    },
+    {
+      "index": 219,
+      "startTimeUnixSeconds": 394200,
+      "map": "Volcano",
+      "variant": "day",
+      "mode": "prioritytarget",
+      "eventId": "generated-event:Volcano:day:prioritytarget:arcade:5:none:false"
+    },
+    {
+      "index": 220,
+      "startTimeUnixSeconds": 396000,
+      "map": "Seastacks",
+      "variant": "day",
+      "mode": "deathmatch",
+      "eventId": "generated-event:Seastacks:day:deathmatch:arcade:5:none:false"
+    },
+    {
+      "index": 221,
+      "startTimeUnixSeconds": 397800,
+      "map": "Countdown",
+      "variant": "day",
+      "mode": "control",
+      "eventId": "generated-event:Countdown:day:control:arcade:5:none:false"
+    },
+    {
+      "index": 222,
+      "startTimeUnixSeconds": 399600,
+      "map": "Stoneforest",
+      "variant": "day",
+      "mode": "deathmatch",
+      "eventId": "generated-event:Stoneforest:day:deathmatch:arcade:5:none:false"
+    },
+    {
+      "index": 223,
+      "startTimeUnixSeconds": 401400,
+      "map": "Colossus",
+      "variant": "day",
+      "mode": "prioritytarget",
+      "eventId": "generated-event:Colossus:day:prioritytarget:arcade:5:none:false"
+    },
+    {
+      "index": 224,
+      "startTimeUnixSeconds": 403200,
+      "map": "Canyon",
+      "variant": "day",
+      "mode": "deathmatch",
+      "eventId": "generated-event:Canyon:day:deathmatch:arcade:5:none:false"
+    },
+    {
+      "index": 225,
+      "startTimeUnixSeconds": 405000,
+      "map": "Arctic",
+      "variant": "day",
+      "mode": "control",
+      "eventId": "generated-event:Arctic:day:control:arcade:5:none:false"
+    },
+    {
+      "index": 226,
+      "startTimeUnixSeconds": 406800,
+      "map": "Volcano",
+      "variant": "day",
+      "mode": "deathmatch",
+      "eventId": "generated-event:Volcano:day:deathmatch:arcade:5:none:false"
+    },
+    {
+      "index": 227,
+      "startTimeUnixSeconds": 408600,
+      "map": "Stoneforest",
+      "variant": "day",
+      "mode": "prioritytarget",
+      "eventId": "generated-event:Stoneforest:day:prioritytarget:arcade:5:none:false"
+    },
+    {
+      "index": 228,
+      "startTimeUnixSeconds": 410400,
+      "map": "Seastacks",
+      "variant": "day",
+      "mode": "deathmatch",
+      "eventId": "generated-event:Seastacks:day:deathmatch:arcade:5:none:false"
+    },
+    {
+      "index": 229,
+      "startTimeUnixSeconds": 412200,
+      "map": "Countdown",
+      "variant": "day",
+      "mode": "control",
+      "eventId": "generated-event:Countdown:day:control:arcade:5:none:false"
+    },
+    {
+      "index": 230,
+      "startTimeUnixSeconds": 414000,
+      "map": "Canyon",
+      "variant": "day",
+      "mode": "deathmatch",
+      "eventId": "generated-event:Canyon:day:deathmatch:arcade:5:none:false"
+    },
+    {
+      "index": 231,
+      "startTimeUnixSeconds": 415800,
+      "map": "Colossus",
+      "variant": "day",
+      "mode": "prioritytarget",
+      "eventId": "generated-event:Colossus:day:prioritytarget:arcade:5:none:false"
+    },
+    {
+      "index": 232,
+      "startTimeUnixSeconds": 417600,
+      "map": "Volcano",
+      "variant": "day",
+      "mode": "deathmatch",
+      "eventId": "generated-event:Volcano:day:deathmatch:arcade:5:none:false"
+    },
+    {
+      "index": 233,
+      "startTimeUnixSeconds": 419400,
+      "map": "Arctic",
+      "variant": "day",
+      "mode": "control",
+      "eventId": "generated-event:Arctic:day:control:arcade:5:none:false"
+    },
+    {
+      "index": 234,
+      "startTimeUnixSeconds": 421200,
+      "map": "Canyon",
+      "variant": "day",
+      "mode": "deathmatch",
+      "eventId": "generated-event:Canyon:day:deathmatch:arcade:5:none:false"
+    },
+    {
+      "index": 235,
+      "startTimeUnixSeconds": 423000,
+      "map": "Stoneforest",
+      "variant": "day",
+      "mode": "prioritytarget",
+      "eventId": "generated-event:Stoneforest:day:prioritytarget:arcade:5:none:false"
+    },
+    {
+      "index": 236,
+      "startTimeUnixSeconds": 424800,
+      "map": "Seastacks",
+      "variant": "day",
+      "mode": "deathmatch",
+      "eventId": "generated-event:Seastacks:day:deathmatch:arcade:5:none:false"
+    },
+    {
+      "index": 237,
+      "startTimeUnixSeconds": 426600,
+      "map": "Countdown",
+      "variant": "day",
+      "mode": "control",
+      "eventId": "generated-event:Countdown:day:control:arcade:5:none:false"
+    },
+    {
+      "index": 238,
+      "startTimeUnixSeconds": 428400,
+      "map": "Colossus",
+      "variant": "day",
+      "mode": "deathmatch",
+      "eventId": "generated-event:Colossus:day:deathmatch:arcade:5:none:false"
+    },
+    {
+      "index": 239,
+      "startTimeUnixSeconds": 430200,
+      "map": "Volcano",
+      "variant": "day",
+      "mode": "prioritytarget",
+      "eventId": "generated-event:Volcano:day:prioritytarget:arcade:5:none:false"
+    },
+    {
+      "index": 240,
+      "startTimeUnixSeconds": 432000,
+      "map": "Arctic",
+      "variant": "day",
+      "mode": "deathmatch",
+      "eventId": "generated-event:Arctic:day:deathmatch:arcade:5:none:false"
+    },
+    {
+      "index": 241,
+      "startTimeUnixSeconds": 433800,
+      "map": "Canyon",
+      "variant": "sunrise",
+      "mode": "control",
+      "eventId": "generated-event:Canyon:sunrise:control:arcade:5:none:false"
+    },
+    {
+      "index": 242,
+      "startTimeUnixSeconds": 435600,
+      "map": "Stoneforest",
+      "variant": "day",
+      "mode": "deathmatch",
+      "eventId": "generated-event:Stoneforest:day:deathmatch:arcade:5:none:false"
+    },
+    {
+      "index": 243,
+      "startTimeUnixSeconds": 437400,
+      "map": "Colossus",
+      "variant": "day",
+      "mode": "prioritytarget",
+      "eventId": "generated-event:Colossus:day:prioritytarget:arcade:5:none:false"
+    },
+    {
+      "index": 244,
+      "startTimeUnixSeconds": 439200,
+      "map": "Seastacks",
+      "variant": "day",
+      "mode": "deathmatch",
+      "eventId": "generated-event:Seastacks:day:deathmatch:arcade:5:none:false"
+    },
+    {
+      "index": 245,
+      "startTimeUnixSeconds": 441000,
+      "map": "Arctic",
+      "variant": "day",
+      "mode": "control",
+      "eventId": "generated-event:Arctic:day:control:arcade:5:none:false"
+    },
+    {
+      "index": 246,
+      "startTimeUnixSeconds": 442800,
+      "map": "Countdown",
+      "variant": "day",
+      "mode": "deathmatch",
+      "eventId": "generated-event:Countdown:day:deathmatch:arcade:5:none:false"
+    },
+    {
+      "index": 247,
+      "startTimeUnixSeconds": 444600,
+      "map": "Volcano",
+      "variant": "day",
+      "mode": "prioritytarget",
+      "eventId": "generated-event:Volcano:day:prioritytarget:arcade:5:none:false"
+    },
+    {
+      "index": 248,
+      "startTimeUnixSeconds": 446400,
+      "map": "Canyon",
+      "variant": "day",
+      "mode": "deathmatch",
+      "eventId": "generated-event:Canyon:day:deathmatch:arcade:5:none:false"
+    },
+    {
+      "index": 249,
+      "startTimeUnixSeconds": 448200,
+      "map": "Colossus",
+      "variant": "day",
+      "mode": "control",
+      "eventId": "generated-event:Colossus:day:control:arcade:5:none:false"
+    },
+    {
+      "index": 250,
+      "startTimeUnixSeconds": 450000,
+      "map": "Arctic",
+      "variant": "snow",
+      "mode": "deathmatch",
+      "eventId": "generated-event:Arctic:snow:deathmatch:arcade:5:none:false"
+    },
+    {
+      "index": 251,
+      "startTimeUnixSeconds": 451800,
+      "map": "Stoneforest",
+      "variant": "day",
+      "mode": "prioritytarget",
+      "eventId": "generated-event:Stoneforest:day:prioritytarget:arcade:5:none:false"
+    },
+    {
+      "index": 252,
+      "startTimeUnixSeconds": 453600,
+      "map": "Countdown",
+      "variant": "day",
+      "mode": "deathmatch",
+      "eventId": "generated-event:Countdown:day:deathmatch:arcade:5:none:false"
+    },
+    {
+      "index": 253,
+      "startTimeUnixSeconds": 455400,
+      "map": "Seastacks",
+      "variant": "day",
+      "mode": "control",
+      "eventId": "generated-event:Seastacks:day:control:arcade:5:none:false"
+    },
+    {
+      "index": 254,
+      "startTimeUnixSeconds": 457200,
+      "map": "Volcano",
+      "variant": "day",
+      "mode": "deathmatch",
+      "eventId": "generated-event:Volcano:day:deathmatch:arcade:5:none:false"
+    },
+    {
+      "index": 255,
+      "startTimeUnixSeconds": 459000,
+      "map": "Canyon",
+      "variant": "day",
+      "mode": "prioritytarget",
+      "eventId": "generated-event:Canyon:day:prioritytarget:arcade:5:none:false"
+    },
+    {
+      "index": 256,
+      "startTimeUnixSeconds": 460800,
+      "map": "Colossus",
+      "variant": "day",
+      "mode": "deathmatch",
+      "eventId": "generated-event:Colossus:day:deathmatch:arcade:5:none:false"
+    },
+    {
+      "index": 257,
+      "startTimeUnixSeconds": 462600,
+      "map": "Seastacks",
+      "variant": "day",
+      "mode": "control",
+      "eventId": "generated-event:Seastacks:day:control:arcade:5:none:false"
+    },
+    {
+      "index": 258,
+      "startTimeUnixSeconds": 464400,
+      "map": "Arctic",
+      "variant": "day",
+      "mode": "deathmatch",
+      "eventId": "generated-event:Arctic:day:deathmatch:arcade:5:none:false"
+    },
+    {
+      "index": 259,
+      "startTimeUnixSeconds": 466200,
+      "map": "Canyon",
+      "variant": "sunrise",
+      "mode": "prioritytarget",
+      "eventId": "generated-event:Canyon:sunrise:prioritytarget:arcade:5:none:false"
+    },
+    {
+      "index": 260,
+      "startTimeUnixSeconds": 468000,
+      "map": "Countdown",
+      "variant": "day",
+      "mode": "deathmatch",
+      "eventId": "generated-event:Countdown:day:deathmatch:arcade:5:none:false"
+    },
+    {
+      "index": 261,
+      "startTimeUnixSeconds": 469800,
+      "map": "Seastacks",
+      "variant": "day",
+      "mode": "control",
+      "eventId": "generated-event:Seastacks:day:control:arcade:5:none:false"
+    },
+    {
+      "index": 262,
+      "startTimeUnixSeconds": 471600,
+      "map": "Volcano",
+      "variant": "day",
+      "mode": "deathmatch",
+      "eventId": "generated-event:Volcano:day:deathmatch:arcade:5:none:false"
+    },
+    {
+      "index": 263,
+      "startTimeUnixSeconds": 473400,
+      "map": "Stoneforest",
+      "variant": "day",
+      "mode": "prioritytarget",
+      "eventId": "generated-event:Stoneforest:day:prioritytarget:arcade:5:none:false"
+    },
+    {
+      "index": 264,
+      "startTimeUnixSeconds": 475200,
+      "map": "Colossus",
+      "variant": "day",
+      "mode": "deathmatch",
+      "eventId": "generated-event:Colossus:day:deathmatch:arcade:5:none:false"
+    },
+    {
+      "index": 265,
+      "startTimeUnixSeconds": 477000,
+      "map": "Canyon",
+      "variant": "sunrise",
+      "mode": "control",
+      "eventId": "generated-event:Canyon:sunrise:control:arcade:5:none:false"
+    },
+    {
+      "index": 266,
+      "startTimeUnixSeconds": 478800,
+      "map": "Arctic",
+      "variant": "day",
+      "mode": "deathmatch",
+      "eventId": "generated-event:Arctic:day:deathmatch:arcade:5:none:false"
+    },
+    {
+      "index": 267,
+      "startTimeUnixSeconds": 480600,
+      "map": "Volcano",
+      "variant": "day",
+      "mode": "prioritytarget",
+      "eventId": "generated-event:Volcano:day:prioritytarget:arcade:5:none:false"
+    },
+    {
+      "index": 268,
+      "startTimeUnixSeconds": 482400,
+      "map": "Seastacks",
+      "variant": "day",
+      "mode": "deathmatch",
+      "eventId": "generated-event:Seastacks:day:deathmatch:arcade:5:none:false"
+    },
+    {
+      "index": 269,
+      "startTimeUnixSeconds": 484200,
+      "map": "Countdown",
+      "variant": "day",
+      "mode": "control",
+      "eventId": "generated-event:Countdown:day:control:arcade:5:none:false"
+    },
+    {
+      "index": 270,
+      "startTimeUnixSeconds": 486000,
+      "map": "Stoneforest",
+      "variant": "day",
+      "mode": "deathmatch",
+      "eventId": "generated-event:Stoneforest:day:deathmatch:arcade:5:none:false"
+    },
+    {
+      "index": 271,
+      "startTimeUnixSeconds": 487800,
+      "map": "Arctic",
+      "variant": "snow",
+      "mode": "prioritytarget",
+      "eventId": "generated-event:Arctic:snow:prioritytarget:arcade:5:none:false"
+    },
+    {
+      "index": 272,
+      "startTimeUnixSeconds": 489600,
+      "map": "Colossus",
+      "variant": "day",
+      "mode": "deathmatch",
+      "eventId": "generated-event:Colossus:day:deathmatch:arcade:5:none:false"
+    },
+    {
+      "index": 273,
+      "startTimeUnixSeconds": 491400,
+      "map": "Canyon",
+      "variant": "day",
+      "mode": "control",
+      "eventId": "generated-event:Canyon:day:control:arcade:5:none:false"
+    },
+    {
+      "index": 274,
+      "startTimeUnixSeconds": 493200,
+      "map": "Volcano",
+      "variant": "day",
+      "mode": "deathmatch",
+      "eventId": "generated-event:Volcano:day:deathmatch:arcade:5:none:false"
+    },
+    {
+      "index": 275,
+      "startTimeUnixSeconds": 495000,
+      "map": "Stoneforest",
+      "variant": "day",
+      "mode": "prioritytarget",
+      "eventId": "generated-event:Stoneforest:day:prioritytarget:arcade:5:none:false"
+    },
+    {
+      "index": 276,
+      "startTimeUnixSeconds": 496800,
+      "map": "Seastacks",
+      "variant": "day",
+      "mode": "deathmatch",
+      "eventId": "generated-event:Seastacks:day:deathmatch:arcade:5:none:false"
+    },
+    {
+      "index": 277,
+      "startTimeUnixSeconds": 498600,
+      "map": "Countdown",
+      "variant": "day",
+      "mode": "control",
+      "eventId": "generated-event:Countdown:day:control:arcade:5:none:false"
+    },
+    {
+      "index": 278,
+      "startTimeUnixSeconds": 500400,
+      "map": "Arctic",
+      "variant": "day",
+      "mode": "deathmatch",
+      "eventId": "generated-event:Arctic:day:deathmatch:arcade:5:none:false"
+    },
+    {
+      "index": 279,
+      "startTimeUnixSeconds": 502200,
+      "map": "Colossus",
+      "variant": "day",
+      "mode": "prioritytarget",
+      "eventId": "generated-event:Colossus:day:prioritytarget:arcade:5:none:false"
+    },
+    {
+      "index": 280,
+      "startTimeUnixSeconds": 504000,
+      "map": "Canyon",
+      "variant": "sunrise",
+      "mode": "deathmatch",
+      "eventId": "generated-event:Canyon:sunrise:deathmatch:arcade:5:none:false"
+    },
+    {
+      "index": 281,
+      "startTimeUnixSeconds": 505800,
+      "map": "Arctic",
+      "variant": "day",
+      "mode": "control",
+      "eventId": "generated-event:Arctic:day:control:arcade:5:none:false"
+    },
+    {
+      "index": 282,
+      "startTimeUnixSeconds": 507600,
+      "map": "Seastacks",
+      "variant": "day",
+      "mode": "deathmatch",
+      "eventId": "generated-event:Seastacks:day:deathmatch:arcade:5:none:false"
+    },
+    {
+      "index": 283,
+      "startTimeUnixSeconds": 509400,
+      "map": "Volcano",
+      "variant": "day",
+      "mode": "prioritytarget",
+      "eventId": "generated-event:Volcano:day:prioritytarget:arcade:5:none:false"
+    },
+    {
+      "index": 284,
+      "startTimeUnixSeconds": 511200,
+      "map": "Countdown",
+      "variant": "day",
+      "mode": "deathmatch",
+      "eventId": "generated-event:Countdown:day:deathmatch:arcade:5:none:false"
+    },
+    {
+      "index": 285,
+      "startTimeUnixSeconds": 513000,
+      "map": "Stoneforest",
+      "variant": "day",
+      "mode": "control",
+      "eventId": "generated-event:Stoneforest:day:control:arcade:5:none:false"
+    },
+    {
+      "index": 286,
+      "startTimeUnixSeconds": 514800,
+      "map": "Colossus",
+      "variant": "day",
+      "mode": "deathmatch",
+      "eventId": "generated-event:Colossus:day:deathmatch:arcade:5:none:false"
+    },
+    {
+      "index": 287,
+      "startTimeUnixSeconds": 516600,
+      "map": "Canyon",
+      "variant": "day",
+      "mode": "prioritytarget",
+      "eventId": "generated-event:Canyon:day:prioritytarget:arcade:5:none:false"
+    },
+    {
+      "index": 288,
+      "startTimeUnixSeconds": 518400,
+      "map": "Seastacks",
+      "variant": "day",
+      "mode": "deathmatch",
+      "eventId": "generated-event:Seastacks:day:deathmatch:arcade:5:none:false"
+    },
+    {
+      "index": 289,
+      "startTimeUnixSeconds": 520200,
+      "map": "Volcano",
+      "variant": "day",
+      "mode": "control",
+      "eventId": "generated-event:Volcano:day:control:arcade:5:none:false"
+    },
+    {
+      "index": 290,
+      "startTimeUnixSeconds": 522000,
+      "map": "Arctic",
+      "variant": "day",
+      "mode": "deathmatch",
+      "eventId": "generated-event:Arctic:day:deathmatch:arcade:5:none:false"
+    },
+    {
+      "index": 291,
+      "startTimeUnixSeconds": 523800,
+      "map": "Colossus",
+      "variant": "day",
+      "mode": "prioritytarget",
+      "eventId": "generated-event:Colossus:day:prioritytarget:arcade:5:none:false"
+    },
+    {
+      "index": 292,
+      "startTimeUnixSeconds": 525600,
+      "map": "Countdown",
+      "variant": "day",
+      "mode": "deathmatch",
+      "eventId": "generated-event:Countdown:day:deathmatch:arcade:5:none:false"
+    },
+    {
+      "index": 293,
+      "startTimeUnixSeconds": 527400,
+      "map": "Canyon",
+      "variant": "day",
+      "mode": "control",
+      "eventId": "generated-event:Canyon:day:control:arcade:5:none:false"
+    },
+    {
+      "index": 294,
+      "startTimeUnixSeconds": 529200,
+      "map": "Colossus",
+      "variant": "day",
+      "mode": "deathmatch",
+      "eventId": "generated-event:Colossus:day:deathmatch:arcade:5:none:false"
+    },
+    {
+      "index": 295,
+      "startTimeUnixSeconds": 531000,
+      "map": "Stoneforest",
+      "variant": "day",
+      "mode": "prioritytarget",
+      "eventId": "generated-event:Stoneforest:day:prioritytarget:arcade:5:none:false"
+    },
+    {
+      "index": 296,
+      "startTimeUnixSeconds": 532800,
+      "map": "Seastacks",
+      "variant": "day",
+      "mode": "deathmatch",
+      "eventId": "generated-event:Seastacks:day:deathmatch:arcade:5:none:false"
+    },
+    {
+      "index": 297,
+      "startTimeUnixSeconds": 534600,
+      "map": "Volcano",
+      "variant": "day",
+      "mode": "control",
+      "eventId": "generated-event:Volcano:day:control:arcade:5:none:false"
+    },
+    {
+      "index": 298,
+      "startTimeUnixSeconds": 536400,
+      "map": "Arctic",
+      "variant": "snow",
+      "mode": "deathmatch",
+      "eventId": "generated-event:Arctic:snow:deathmatch:arcade:5:none:false"
+    },
+    {
+      "index": 299,
+      "startTimeUnixSeconds": 538200,
+      "map": "Canyon",
+      "variant": "day",
+      "mode": "prioritytarget",
+      "eventId": "generated-event:Canyon:day:prioritytarget:arcade:5:none:false"
+    },
+    {
+      "index": 300,
+      "startTimeUnixSeconds": 540000,
+      "map": "Countdown",
+      "variant": "day",
+      "mode": "deathmatch",
+      "eventId": "generated-event:Countdown:day:deathmatch:arcade:5:none:false"
+    },
+    {
+      "index": 301,
+      "startTimeUnixSeconds": 541800,
+      "map": "Stoneforest",
+      "variant": "day",
+      "mode": "control",
+      "eventId": "generated-event:Stoneforest:day:control:arcade:5:none:false"
+    },
+    {
+      "index": 302,
+      "startTimeUnixSeconds": 543600,
+      "map": "Colossus",
+      "variant": "day",
+      "mode": "deathmatch",
+      "eventId": "generated-event:Colossus:day:deathmatch:arcade:5:none:false"
+    },
+    {
+      "index": 303,
+      "startTimeUnixSeconds": 545400,
+      "map": "Volcano",
+      "variant": "day",
+      "mode": "prioritytarget",
+      "eventId": "generated-event:Volcano:day:prioritytarget:arcade:5:none:false"
+    },
+    {
+      "index": 304,
+      "startTimeUnixSeconds": 547200,
+      "map": "Canyon",
+      "variant": "sunrise",
+      "mode": "deathmatch",
+      "eventId": "generated-event:Canyon:sunrise:deathmatch:arcade:5:none:false"
+    },
+    {
+      "index": 305,
+      "startTimeUnixSeconds": 549000,
+      "map": "Arctic",
+      "variant": "day",
+      "mode": "control",
+      "eventId": "generated-event:Arctic:day:control:arcade:5:none:false"
+    },
+    {
+      "index": 306,
+      "startTimeUnixSeconds": 550800,
+      "map": "Seastacks",
+      "variant": "day",
+      "mode": "deathmatch",
+      "eventId": "generated-event:Seastacks:day:deathmatch:arcade:5:none:false"
+    },
+    {
+      "index": 307,
+      "startTimeUnixSeconds": 552600,
+      "map": "Stoneforest",
+      "variant": "day",
+      "mode": "prioritytarget",
+      "eventId": "generated-event:Stoneforest:day:prioritytarget:arcade:5:none:false"
+    },
+    {
+      "index": 308,
+      "startTimeUnixSeconds": 554400,
+      "map": "Countdown",
+      "variant": "day",
+      "mode": "deathmatch",
+      "eventId": "generated-event:Countdown:day:deathmatch:arcade:5:none:false"
+    },
+    {
+      "index": 309,
+      "startTimeUnixSeconds": 556200,
+      "map": "Colossus",
+      "variant": "day",
+      "mode": "control",
+      "eventId": "generated-event:Colossus:day:control:arcade:5:none:false"
+    },
+    {
+      "index": 310,
+      "startTimeUnixSeconds": 558000,
+      "map": "Seastacks",
+      "variant": "day",
+      "mode": "deathmatch",
+      "eventId": "generated-event:Seastacks:day:deathmatch:arcade:5:none:false"
+    },
+    {
+      "index": 311,
+      "startTimeUnixSeconds": 559800,
+      "map": "Canyon",
+      "variant": "day",
+      "mode": "prioritytarget",
+      "eventId": "generated-event:Canyon:day:prioritytarget:arcade:5:none:false"
+    },
+    {
+      "index": 312,
+      "startTimeUnixSeconds": 561600,
+      "map": "Stoneforest",
+      "variant": "day",
+      "mode": "deathmatch",
+      "eventId": "generated-event:Stoneforest:day:deathmatch:arcade:5:none:false"
+    },
+    {
+      "index": 313,
+      "startTimeUnixSeconds": 563400,
+      "map": "Countdown",
+      "variant": "day",
+      "mode": "control",
+      "eventId": "generated-event:Countdown:day:control:arcade:5:none:false"
+    },
+    {
+      "index": 314,
+      "startTimeUnixSeconds": 565200,
+      "map": "Arctic",
+      "variant": "day",
+      "mode": "deathmatch",
+      "eventId": "generated-event:Arctic:day:deathmatch:arcade:5:none:false"
+    },
+    {
+      "index": 315,
+      "startTimeUnixSeconds": 567000,
+      "map": "Canyon",
+      "variant": "day",
+      "mode": "prioritytarget",
+      "eventId": "generated-event:Canyon:day:prioritytarget:arcade:5:none:false"
+    },
+    {
+      "index": 316,
+      "startTimeUnixSeconds": 568800,
+      "map": "Volcano",
+      "variant": "day",
+      "mode": "deathmatch",
+      "eventId": "generated-event:Volcano:day:deathmatch:arcade:5:none:false"
+    },
+    {
+      "index": 317,
+      "startTimeUnixSeconds": 570600,
+      "map": "Colossus",
+      "variant": "day",
+      "mode": "control",
+      "eventId": "generated-event:Colossus:day:control:arcade:5:none:false"
+    },
+    {
+      "index": 318,
+      "startTimeUnixSeconds": 572400,
+      "map": "Seastacks",
+      "variant": "day",
+      "mode": "deathmatch",
+      "eventId": "generated-event:Seastacks:day:deathmatch:arcade:5:none:false"
+    },
+    {
+      "index": 319,
+      "startTimeUnixSeconds": 574200,
+      "map": "Stoneforest",
+      "variant": "day",
+      "mode": "prioritytarget",
+      "eventId": "generated-event:Stoneforest:day:prioritytarget:arcade:5:none:false"
+    },
+    {
+      "index": 320,
+      "startTimeUnixSeconds": 576000,
+      "map": "Arctic",
+      "variant": "day",
+      "mode": "deathmatch",
+      "eventId": "generated-event:Arctic:day:deathmatch:arcade:5:none:false"
+    },
+    {
+      "index": 321,
+      "startTimeUnixSeconds": 577800,
+      "map": "Countdown",
+      "variant": "day",
+      "mode": "control",
+      "eventId": "generated-event:Countdown:day:control:arcade:5:none:false"
+    },
+    {
+      "index": 322,
+      "startTimeUnixSeconds": 579600,
+      "map": "Canyon",
+      "variant": "sunrise",
+      "mode": "deathmatch",
+      "eventId": "generated-event:Canyon:sunrise:deathmatch:arcade:5:none:false"
+    },
+    {
+      "index": 323,
+      "startTimeUnixSeconds": 581400,
+      "map": "Colossus",
+      "variant": "day",
+      "mode": "prioritytarget",
+      "eventId": "generated-event:Colossus:day:prioritytarget:arcade:5:none:false"
+    },
+    {
+      "index": 324,
+      "startTimeUnixSeconds": 583200,
+      "map": "Volcano",
+      "variant": "day",
+      "mode": "deathmatch",
+      "eventId": "generated-event:Volcano:day:deathmatch:arcade:5:none:false"
+    },
+    {
+      "index": 325,
+      "startTimeUnixSeconds": 585000,
+      "map": "Countdown",
+      "variant": "day",
+      "mode": "control",
+      "eventId": "generated-event:Countdown:day:control:arcade:5:none:false"
+    },
+    {
+      "index": 326,
+      "startTimeUnixSeconds": 586800,
+      "map": "Seastacks",
+      "variant": "day",
+      "mode": "deathmatch",
+      "eventId": "generated-event:Seastacks:day:deathmatch:arcade:5:none:false"
+    },
+    {
+      "index": 327,
+      "startTimeUnixSeconds": 588600,
+      "map": "Stoneforest",
+      "variant": "day",
+      "mode": "prioritytarget",
+      "eventId": "generated-event:Stoneforest:day:prioritytarget:arcade:5:none:false"
+    },
+    {
+      "index": 328,
+      "startTimeUnixSeconds": 590400,
+      "map": "Arctic",
+      "variant": "snow",
+      "mode": "deathmatch",
+      "eventId": "generated-event:Arctic:snow:deathmatch:arcade:5:none:false"
+    },
+    {
+      "index": 329,
+      "startTimeUnixSeconds": 592200,
+      "map": "Colossus",
+      "variant": "day",
+      "mode": "control",
+      "eventId": "generated-event:Colossus:day:control:arcade:5:none:false"
+    },
+    {
+      "index": 330,
+      "startTimeUnixSeconds": 594000,
+      "map": "Canyon",
+      "variant": "day",
+      "mode": "deathmatch",
+      "eventId": "generated-event:Canyon:day:deathmatch:arcade:5:none:false"
+    },
+    {
+      "index": 331,
+      "startTimeUnixSeconds": 595800,
+      "map": "Volcano",
+      "variant": "day",
+      "mode": "prioritytarget",
+      "eventId": "generated-event:Volcano:day:prioritytarget:arcade:5:none:false"
+    },
+    {
+      "index": 332,
+      "startTimeUnixSeconds": 597600,
+      "map": "Stoneforest",
+      "variant": "day",
+      "mode": "deathmatch",
+      "eventId": "generated-event:Stoneforest:day:deathmatch:arcade:5:none:false"
+    },
+    {
+      "index": 333,
+      "startTimeUnixSeconds": 599400,
+      "map": "Seastacks",
+      "variant": "day",
+      "mode": "control",
+      "eventId": "generated-event:Seastacks:day:control:arcade:5:none:false"
+    },
+    {
+      "index": 334,
+      "startTimeUnixSeconds": 601200,
+      "map": "Arctic",
+      "variant": "snow",
+      "mode": "deathmatch",
+      "eventId": "generated-event:Arctic:snow:deathmatch:arcade:5:none:false"
+    },
+    {
+      "index": 335,
+      "startTimeUnixSeconds": 603000,
+      "map": "Canyon",
+      "variant": "day",
+      "mode": "prioritytarget",
+      "eventId": "generated-event:Canyon:day:prioritytarget:arcade:5:none:false"
+    }
+  ]
+}

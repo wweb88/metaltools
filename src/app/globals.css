@@ -48,3 +48,32 @@ body {
   border: 1px solid rgba(0, 229, 255, 0.1);
   box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
 }
+
+@keyframes hud-shimmer {
+  0% {
+    transform: translateX(-100%);
+  }
+  100% {
+    transform: translateX(250%);
+  }
+}
+
+@keyframes hud-next-pulse {
+  0%,
+  100% {
+    box-shadow: 0 0 0 0 rgba(255, 115, 59, 0.12);
+    border-color: rgba(255, 255, 255, 0.22);
+  }
+  50% {
+    box-shadow: 0 0 18px 0 rgba(255, 115, 59, 0.24);
+    border-color: rgba(255, 115, 59, 0.55);
+  }
+}
+
+.hud-progress-sheen {
+  animation: hud-shimmer 2.6s ease-in-out infinite;
+}
+
+.hud-next-pulse {
+  animation: hud-next-pulse 2.8s ease-in-out infinite;
+}

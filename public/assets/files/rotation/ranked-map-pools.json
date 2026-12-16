@@ -1,0 +1,49 @@
+{
+  "source": "ranked-map-pools.config",
+  "bundleVersion": "20796.5.3590",
+  "seasonOverrides": [],
+  "pools": [
+    {
+      "modeKey": "deathmatch",
+      "mode": "deathmatch",
+      "mapConfigIds": [
+        "CanyonMapConfig",
+        "SeastacksMapConfig",
+        "ArcticMapConfig"
+      ],
+      "maps": [
+        "Canyon",
+        "Seastacks",
+        "Arctic"
+      ]
+    },
+    {
+      "modeKey": "control-points",
+      "mode": "control",
+      "mapConfigIds": [
+        "CanyonMapConfig",
+        "SeastacksMapConfig",
+        "ArcticMapConfig"
+      ],
+      "maps": [
+        "Canyon",
+        "Seastacks",
+        "Arctic"
+      ]
+    },
+    {
+      "modeKey": "priority-target",
+      "mode": "prioritytarget",
+      "mapConfigIds": [
+        "CanyonMapConfig",
+        "StoneforestMapConfig",
+        "ArcticMapConfig"
+      ],
+      "maps": [
+        "Canyon",
+        "Stoneforest",
+        "Arctic"
+      ]
+    }
+  ]
+}
