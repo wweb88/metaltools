@@ -95,7 +95,7 @@ export function ActiveRotationHero({
 
   const cardStyle: AccentStyle = {
     "--mode-accent": modeMeta.accent,
-    borderLeftWidth: "6px",
+    borderLeftWidth: "4px",
     borderLeftColor: modeMeta.accent,
   };
 
@@ -115,23 +115,23 @@ export function ActiveRotationHero({
         className="absolute inset-0 pointer-events-none"
         style={{
           background:
-            "linear-gradient(95deg, rgba(11,16,22,0.84) 0%, rgba(17,26,36,0.50) 48%, rgba(20,30,41,0.15) 100%)",
+            "linear-gradient(95deg, rgba(11,16,22,0.88) 0%, rgba(17,26,36,0.62) 52%, rgba(14,22,32,0.52) 100%)",
         }}
       />
       {/* Subtle radial glow tinted by active mode */}
       <div
-        className="absolute -top-24 -left-24 w-80 h-80 rounded-full blur-[110px] opacity-25 pointer-events-none"
+        className="absolute -top-20 -left-20 w-64 h-64 rounded-full blur-[95px] opacity-25 pointer-events-none"
         style={{ backgroundColor: modeMeta.accent }}
       />
 
-      <div className="relative z-10 p-5 sm:p-6 space-y-5">
+      <div className="relative z-10 p-3.5 sm:p-4 space-y-3">
         {/* Top Row: Mode icon + title + solid badge */}
         <div className="flex items-start justify-between gap-3">
-          <div className="flex items-center gap-3.5 min-w-0">
+          <div className="flex items-center gap-3 min-w-0">
             <div
-              className="relative w-12 h-12 sm:w-14 sm:h-14 shrink-0 rounded-xl bg-[#0b1016]/85 border border-white/15 p-2 flex items-center justify-center"
+              className="relative w-10 h-10 sm:w-11 sm:h-11 shrink-0 rounded-xl bg-[#0b1016]/85 border border-white/15 p-1.5 flex items-center justify-center"
               style={{
-                boxShadow: `0 0 22px ${modeMeta.accent}45`,
+                boxShadow: `0 0 18px ${modeMeta.accent}45`,
               }}
             >
               <img
@@ -142,20 +142,20 @@ export function ActiveRotationHero({
             </div>
 
             <div className="min-w-0">
-              <h2 className="text-2xl sm:text-[26px] font-black uppercase tracking-[0.08em] text-white leading-tight truncate">
+              <h2 className="text-lg sm:text-xl font-black uppercase tracking-[0.08em] text-white leading-tight truncate">
                 {modeTitle}
               </h2>
-              <p className="text-sm sm:text-base font-semibold uppercase tracking-[0.14em] text-slate-400">
+              <p className="text-xs sm:text-[13px] font-semibold uppercase tracking-[0.14em] text-slate-300/90">
                 {modeSubtitle}
               </p>
             </div>
           </div>
 
           <span
-            className="shrink-0 px-3 py-1.5 rounded-lg text-sm sm:text-base font-black uppercase tracking-[0.18em] text-[#0b1016] shadow-lg"
+            className="shrink-0 px-2.5 py-1 rounded-lg text-xs sm:text-sm font-black uppercase tracking-[0.18em] text-[#0b1016] shadow-lg"
             style={{
               backgroundColor: modeMeta.accent,
-              boxShadow: `0 0 18px ${modeMeta.accent}55`,
+              boxShadow: `0 0 16px ${modeMeta.accent}55`,
             }}
           >
             {modeBadge}
@@ -163,18 +163,18 @@ export function ActiveRotationHero({
         </div>
 
         {/* Mode Rules */}
-        <p className="text-base text-slate-300 leading-relaxed max-w-2xl">
+        <p className="text-sm text-slate-200/90 leading-snug max-w-2xl drop-shadow-[0_1px_4px_rgba(0,0,0,0.85)]">
           {modeRules}
         </p>
 
         {/* Side-by-side Map Chips (stacked below 560px) */}
-        <div className="grid grid-cols-1 min-[560px]:grid-cols-2 gap-3">
+        <div className="grid grid-cols-1 min-[560px]:grid-cols-2 gap-2.5">
           {/* Current Map Chip */}
           <div
-            className="relative overflow-hidden rounded-xl border bg-[#0b1016]/80 min-h-[116px] sm:min-h-[128px] flex flex-col justify-between p-4"
+            className="relative overflow-hidden rounded-xl border bg-[#0b1016]/80 min-h-[78px] sm:min-h-[84px] flex flex-col justify-between px-3.5 py-2.5"
             style={{
               borderColor: `${modeMeta.accent}88`,
-              boxShadow: `inset 0 0 24px ${modeMeta.accent}18`,
+              boxShadow: `inset 0 0 20px ${modeMeta.accent}18`,
             }}
           >
             <div
@@ -187,27 +187,27 @@ export function ActiveRotationHero({
               className="absolute inset-0"
               style={{
                 background:
-                  "linear-gradient(180deg, rgba(11,16,22,0.55) 0%, rgba(11,16,22,0.14) 48%, rgba(11,16,22,0.75) 100%)",
+                  "linear-gradient(180deg, rgba(11,16,22,0.62) 0%, rgba(11,16,22,0.18) 48%, rgba(11,16,22,0.80) 100%)",
               }}
             />
             <div className="relative z-10 flex items-center justify-between gap-2">
               <span
-                className="text-xs font-black uppercase tracking-[0.2em]"
+                className="text-xs font-black uppercase tracking-[0.2em] drop-shadow-[0_1px_4px_rgba(0,0,0,0.9)]"
                 style={{ color: modeMeta.accent }}
               >
                 {t.rotationPage.currentMapLabel}
               </span>
               <WeatherPill variant={currentVariant} language={language} />
             </div>
-            <div className="relative z-10 mt-2">
-              <p className="text-lg sm:text-xl font-black uppercase tracking-[0.08em] text-white truncate drop-shadow-[0_2px_6px_rgba(0,0,0,0.95)]">
+            <div className="relative z-10 mt-1">
+              <p className="text-base sm:text-lg font-black uppercase tracking-[0.08em] text-white truncate drop-shadow-[0_2px_6px_rgba(0,0,0,0.95)]">
                 {currentMapName}
               </p>
             </div>
           </div>
 
           {/* Next Map Chip */}
-          <div className="hud-next-pulse relative overflow-hidden rounded-xl border border-dashed border-white/25 bg-[#0b1016]/80 min-h-[116px] sm:min-h-[128px] flex flex-col justify-between p-4">
+          <div className="hud-next-pulse relative overflow-hidden rounded-xl border border-dashed border-white/25 bg-[#0b1016]/80 min-h-[78px] sm:min-h-[84px] flex flex-col justify-between px-3.5 py-2.5">
             <div
               className="absolute inset-0 bg-cover bg-center"
               style={{
@@ -218,17 +218,17 @@ export function ActiveRotationHero({
               className="absolute inset-0"
               style={{
                 background:
-                  "linear-gradient(180deg, rgba(11,16,22,0.58) 0%, rgba(11,16,22,0.18) 48%, rgba(11,16,22,0.78) 100%)",
+                  "linear-gradient(180deg, rgba(11,16,22,0.62) 0%, rgba(11,16,22,0.20) 48%, rgba(11,16,22,0.80) 100%)",
               }}
             />
             <div className="relative z-10 flex items-center justify-between gap-2">
-              <span className="text-xs font-black uppercase tracking-[0.2em] text-[#ff733b]">
+              <span className="text-xs font-black uppercase tracking-[0.2em] text-[#ff733b] drop-shadow-[0_1px_4px_rgba(0,0,0,0.9)]">
                 {t.rotationPage.nextMapLabel}
               </span>
               <WeatherPill variant={nextVariant} language={language} />
             </div>
-            <div className="relative z-10 mt-2 flex items-center justify-between gap-2">
-              <p className="text-lg sm:text-xl font-black uppercase tracking-[0.08em] text-slate-100 truncate drop-shadow-[0_2px_6px_rgba(0,0,0,0.95)]">
+            <div className="relative z-10 mt-1 flex items-center justify-between gap-2">
+              <p className="text-base sm:text-lg font-black uppercase tracking-[0.08em] text-slate-100 truncate drop-shadow-[0_2px_6px_rgba(0,0,0,0.95)]">
                 {nextMapName}
               </p>
               <ArrowRight className="w-4 h-4 shrink-0 text-[#ff733b]/80" />
@@ -237,39 +237,39 @@ export function ActiveRotationHero({
         </div>
 
         {/* Countdown Row */}
-        <div className="pt-1 flex flex-col min-[560px]:flex-row min-[560px]:items-end justify-between gap-4 border-t border-white/10">
+        <div className="pt-2 flex flex-col min-[560px]:flex-row min-[560px]:items-end justify-between gap-3 border-t border-white/10">
           <div>
-            <span className="block text-[13px] font-black uppercase tracking-[0.2em] text-slate-400">
+            <span className="block text-xs font-black uppercase tracking-[0.2em] text-slate-300 drop-shadow-[0_1px_4px_rgba(0,0,0,0.9)]">
               {t.rotationPage.changesIn}
             </span>
-            <div className="font-mono tabular-nums text-[38px] sm:text-[50px] font-black tracking-wider text-[#ff733b] drop-shadow-[0_0_16px_rgba(255,115,59,0.45)] leading-none mt-1">
+            <div className="font-mono tabular-nums text-[30px] sm:text-[36px] font-black tracking-wider text-[#ff733b] drop-shadow-[0_0_14px_rgba(255,115,59,0.45)] leading-none mt-0.5">
               {formatCountdown(secondsRemaining)}
             </div>
           </div>
 
           <div className="min-[560px]:text-right">
-            <span className="block text-[13px] font-black uppercase tracking-[0.2em] text-slate-400">
+            <span className="block text-xs font-black uppercase tracking-[0.2em] text-slate-300 drop-shadow-[0_1px_4px_rgba(0,0,0,0.9)]">
               {t.rotationPage.nextMode}
             </span>
-            <div className="mt-1 flex items-center min-[560px]:justify-end gap-2">
+            <div className="mt-0.5 flex items-center min-[560px]:justify-end gap-1.5">
               <img
                 src={nextModeMeta.icon}
                 alt={nextModePrimary}
-                className="w-5 h-5 object-contain shrink-0"
+                className="w-4 h-4 sm:w-5 sm:h-5 object-contain shrink-0"
               />
-              <span className="text-lg sm:text-xl font-extrabold uppercase tracking-wider text-white">
+              <span className="text-base sm:text-[17px] font-extrabold uppercase tracking-wider text-white drop-shadow-[0_1px_4px_rgba(0,0,0,0.9)]">
                 {nextModePrimary}
               </span>
             </div>
-            <p className="text-sm font-mono text-slate-400 mt-0.5">
+            <p className="text-xs sm:text-[13px] font-mono text-slate-300/90 mt-0.5 drop-shadow-[0_1px_4px_rgba(0,0,0,0.9)]">
               {formatLocalTimeShort(slotEndUnix)} · {nextModeSecondary}
             </p>
           </div>
         </div>
 
         {/* 30-Minute Progress Bar */}
-        <div className="space-y-1.5">
-          <div className="relative h-2.5 w-full rounded-full bg-[#0b1016] border border-[#22303f] overflow-hidden">
+        <div className="space-y-1">
+          <div className="relative h-2 w-full rounded-full bg-[#0b1016] border border-[#22303f] overflow-hidden">
             <div
               className="relative h-full rounded-full transition-[width] duration-500 ease-linear overflow-hidden"
               style={{
@@ -282,7 +282,7 @@ export function ActiveRotationHero({
             </div>
           </div>
 
-          <div className="flex items-center justify-between text-[13px] font-mono tabular-nums text-slate-400">
+          <div className="flex items-center justify-between text-xs font-mono tabular-nums text-slate-200/90 drop-shadow-[0_1px_4px_rgba(0,0,0,0.9)]">
             <span>{formatLocalTimeShort(slotStartUnix)}</span>
             <span>{formatLocalTimeShort(slotEndUnix)}</span>
           </div>

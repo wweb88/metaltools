@@ -8,7 +8,7 @@ export const metadata: Metadata = {
 
 export default function LevelCalculatorPage() {
   return (
-    <main className="min-h-screen pt-12">
+    <main className="min-h-screen pt-4 md:pt-6 pb-10">
       <LevelCalculatorClient />
     </main>
   );

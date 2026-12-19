@@ -20,7 +20,7 @@ body {
   background: var(--background);
   color: var(--foreground);
   font-family: var(--font-gaming);
-  overflow-x: hidden;
+  overflow-x: clip;
 }
 
 /* Custom scrollbar for gaming feel */

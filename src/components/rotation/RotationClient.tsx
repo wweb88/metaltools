@@ -239,11 +239,11 @@ export function RotationClient() {
       {/* 4. Upcoming 8 Slots (4 hours) */}
       <UpcomingSlotsList slots={upcomingSlots} />
 
-      {/* 5. Quick Map / Mode Finder */}
-      <MapFinderPanel schedule={schedule} nowMs={nowMs} />
-
-      {/* 6. Collapsible Ranked Map Pools */}
+      {/* 5. Ranked Map Pools (always visible) */}
       <RankedPoolsPanel pools={rankedPools} />
+
+      {/* 6. Quick Map / Mode Finder */}
+      <MapFinderPanel schedule={schedule} nowMs={nowMs} />
 
       {/* 7. Discreet Footer Note */}
       <footer className="rounded-xl bg-[#0b1016]/70 border border-[#22303f]/80 px-4 py-4 text-sm text-slate-400 space-y-3">

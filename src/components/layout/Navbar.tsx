@@ -10,7 +10,7 @@ import {
   Home,
   Menu,
   X,
-  User,
+  Plane,
   Globe,
   ChevronLeft,
   ChevronRight,
@@ -56,7 +56,7 @@ export function Navbar() {
     // { name: t.nav.squadTool, path: "/squad-tool", icon: Crosshair },
     { name: t.nav.levelCalculator, path: "/level-calculator", icon: Calculator },
     // { name: t.nav.rules, path: "/reglamentos", icon: ScrollText },
-    { name: t.nav.hangar, path: "/hangar", icon: User },
+    { name: t.nav.hangar, path: "/hangar", icon: Plane },
     { name: t.nav.streamers, path: "/streamers", icon: Radio },
   ];
 
@@ -65,7 +65,7 @@ export function Navbar() {
       {/* DESKTOP COLLAPSIBLE SIDEBAR */}
       <aside
         className={cn(
-          "hidden md:flex flex-col justify-between sticky top-0 h-screen shrink-0 z-40 glass-panel border-r border-white/10 transition-[width] duration-300 ease-in-out select-none relative",
+          "hidden md:flex flex-col justify-between sticky top-0 self-start h-screen shrink-0 z-40 glass-panel border-r border-white/10 transition-[width] duration-300 ease-in-out select-none",
           isCollapsed ? "w-20" : "w-64"
         )}
       >

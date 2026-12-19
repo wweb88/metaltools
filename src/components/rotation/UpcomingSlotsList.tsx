@@ -24,7 +24,7 @@ export function UpcomingSlotsList({ slots }: UpcomingSlotsListProps) {
   return (
     <section className="rounded-2xl bg-[#141e29]/85 backdrop-blur-md border border-[#22303f] overflow-hidden shadow-[0_12px_35px_rgba(0,0,0,0.45)]">
       {/* Header */}
-      <div className="px-4 sm:px-5 py-3.5 border-b border-[#22303f] bg-[#0b1016]/60 flex items-center justify-between gap-2">
+      <div className="px-4 sm:px-5 py-2.5 border-b border-[#22303f] bg-[#0b1016]/60 flex items-center justify-between gap-2">
         <div className="flex items-center gap-2">
           <Clock className="w-4 h-4 text-[var(--color-gaming-accent)] shrink-0" />
           <h3 className="text-sm sm:text-base font-black uppercase tracking-[0.2em] text-white">
@@ -65,7 +65,7 @@ export function UpcomingSlotsList({ slots }: UpcomingSlotsListProps) {
                     }
                   : undefined
               }
-              className={`group relative overflow-hidden px-3.5 sm:px-5 py-5 sm:py-6 min-h-[76px] sm:min-h-[84px] flex items-center transition-colors duration-200 ${
+              className={`group relative overflow-hidden px-3.5 sm:px-4 py-2.5 sm:py-3 min-h-[50px] sm:min-h-[54px] flex items-center transition-colors duration-200 ${
                 slot.isCurrent ? "" : "hover:bg-white/[0.04] border-l-4 border-transparent"
               }`}
             >
