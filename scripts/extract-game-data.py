@@ -108,6 +108,11 @@ IMAGE_BIG_OVERRIDES: Dict[str, str] = {
     "typhoon-v2": "FGR4.png",
 }
 
+# Explicit aircraft designation overrides where display convention differs from game strings
+DESIGNATION_OVERRIDES: Dict[str, str] = {
+    "f23": "YF-23",
+}
+
 
 def deobf(data: bytes) -> bytes:
     """Reverse Metalstorm manifest obfuscation (byte reversal + cyclic 8-byte key)."""
@@ -1479,7 +1484,8 @@ def main() -> None:
         slug = v_id.split(":", 1)[1]
         family_id = (v.get("familyConfig") or {}).get("_r", "")
         st = v.get("strings") or {}
-        designation = loc_en.get(st.get("designation", ""), slug.upper())
+        raw_designation = loc_en.get(st.get("designation", ""), slug.upper())
+        designation = DESIGNATION_OVERRIDES.get(slug, raw_designation)
         name = loc_en.get(st.get("name", ""), slug)
         display_name = format_display_name(designation, name, st.get("nameOrder", "designationThenName"))
         role = v.get("summaryRole", "LGT")
@@ -1590,12 +1596,18 @@ def main() -> None:
                         "stats": node_stats,
                     }
                 )
+            sub_name = loc_pair(loc_es, loc_en, tr.get("nameLocKey"))
+            if t_type == "fuselage" and slug in DESIGNATION_OVERRIDES:
+                if sub_name["es"] == raw_designation:
+                    sub_name["es"] = designation
+                if sub_name["en"] == raw_designation:
+                    sub_name["en"] = designation
             systems.append(
                 {
                     "id": tid,
                     "type": t_type,
                     "resourceKey": meta_t["resourceKey"],
-                    "subName": loc_pair(loc_es, loc_en, tr.get("nameLocKey")),
+                    "subName": sub_name,
                     "requiredAircraftLevels": meta_t["requiredAircraftLevels"],
                     "branchNames": meta_t["branchNames"],
                     "nodes": nodes,

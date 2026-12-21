@@ -3,7 +3,7 @@
     "bundleVersion": "20796.5.3590",
     "clientBuildId": "aircombat_windows-epic_dd1e887b_2026-12-08_21-33",
     "clientPlatformVersion": 198,
-    "extractedAtUtc": "2026-12-19T02:49:33Z",
+    "extractedAtUtc": "2026-12-21T19:28:11Z",
     "aircraftCount": 46
   },
   "resources": {
@@ -99249,9 +99249,9 @@
       "id": "aircraft:f23",
       "slug": "f23",
       "familyId": "family:f23",
-      "designation": "F-23",
+      "designation": "YF-23",
       "name": "Black Widow",
-      "displayName": "F-23 Black Widow",
+      "displayName": "YF-23 Black Widow",
       "description": {
         "es": "Diseñado para combinar velocidad y sigilo, este interceptor de quinta generación ataca desde ángulos inesperados. Sus sistemas avanzados te permiten detectar amenazas, tomar el control del combate y mantener a tus oponentes a la defensiva.",
         "en": "Built for speed and stealth, this 5th Gen Interceptor strikes from unexpected angles. Advanced systems let you spot threats, take control, and keep opponents on the defensive."
@@ -99389,8 +99389,8 @@
           "type": "fuselage",
           "resourceKey": "airframe",
           "subName": {
-            "es": "F-23",
-            "en": "F-23"
+            "es": "YF-23",
+            "en": "YF-23"
           },
           "requiredAircraftLevels": [
             6,
