@@ -187,6 +187,7 @@ export interface GameData {
     bundleVersion: string;
     clientBuildId: string;
     clientPlatformVersion: number;
+    contentManifestHash?: string;
     extractedAtUtc: string;
     aircraftCount: number;
   };

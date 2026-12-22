@@ -109,9 +109,17 @@ IMAGE_BIG_OVERRIDES: Dict[str, str] = {
 }
 
 # Explicit aircraft designation overrides where display convention differs from game strings
-DESIGNATION_OVERRIDES: Dict[str, str] = {
-    "f23": "YF-23",
-}
+DESIGNATION_OVERRIDES: Dict[str, str] = {}
+
+DEFAULT_DOWNLOAD_DIR = (
+    Path(os.environ.get("USERPROFILE", str(Path.home())))
+    / "AppData"
+    / "LocalLow"
+    / "Starform"
+    / "Metalstorm"
+    / "content-download"
+    / "aircombat"
+)
 
 
 def deobf(data: bytes) -> bytes:
@@ -810,30 +818,90 @@ def resolve_image_big(slug: str, designation: str, images_dir: Path) -> Optional
     return None
 
 
-def load_manifests(bundle_dir: Path) -> Tuple[Dict[str, Any], Dict[str, Any]]:
+def load_json_maybe_obf(path: Path) -> Any:
+    raw = path.read_bytes()
+    if raw[:1] in (b"{", b"["):
+        return json.loads(raw.decode("utf-8"))
+    return json.loads(deobf(raw).decode("utf-8"))
+
+
+def load_manifests(
+    bundle_dir: Path,
+    download_dir: Optional[Path] = None,
+) -> Tuple[Dict[str, Any], Dict[str, Any], Dict[str, Any], str, bool]:
     bm_path = bundle_dir / "bundle-manifest.json"
     if not bm_path.exists():
         raise FileNotFoundError(f"bundle-manifest.json not found in {bundle_dir}")
     bundle_manifest = json.loads(deobf(bm_path.read_bytes()))
-    cm_hash = bundle_manifest.get("contentManifestHash")
+    cm_hash = bundle_manifest.get("contentManifestHash", "")
     cm_path = bundle_dir / f"content-manifest-{cm_hash}-v4-ob"
     if not cm_path.exists():
         matches = sorted(bundle_dir.glob("content-manifest-*-v4-ob"))
         if not matches:
             raise FileNotFoundError(f"content-manifest-*-v4-ob not found in {bundle_dir}")
         cm_path = matches[0]
-    content_manifest = json.loads(deobf(cm_path.read_bytes()))
-    return bundle_manifest, content_manifest
+    base_content_manifest = json.loads(deobf(cm_path.read_bytes()))
+    active_content_manifest = base_content_manifest
+    active_cm_hash = cm_hash
+    ota_active = False
+
+    if download_dir is not None:
+        dm_path = download_dir / "download-manifest-v8.json"
+        if dm_path.exists():
+            dm = load_json_maybe_obf(dm_path)
+            ota_hash = dm.get("activeContentManifestHash")
+            if ota_hash and (download_dir / ota_hash).exists():
+                active_content_manifest = load_json_maybe_obf(download_dir / ota_hash)
+                active_cm_hash = ota_hash
+                ota_active = True
+
+    return bundle_manifest, active_content_manifest, base_content_manifest, active_cm_hash, ota_active
 
 
-def load_config(bundle_dir: Path, file_map: Dict[str, Any], name: str) -> Any:
-    entry = file_map.get(name)
-    if not entry:
+def resolve_entry_path(
+    bundle_dir: Path,
+    file_map: Dict[str, Any],
+    rel_path: str,
+    download_dir: Optional[Path] = None,
+    base_file_map: Optional[Dict[str, Any]] = None,
+) -> Optional[Path]:
+    entry = file_map.get(rel_path)
+    if entry:
+        h = entry["hash"]
+        if download_dir is not None:
+            ota_path = download_dir / h
+            if ota_path.exists():
+                return ota_path
+        base_path = bundle_dir / f"content-{h}-v4"
+        if base_path.exists():
+            return base_path
+    if base_file_map is not None:
+        base_entry = base_file_map.get(rel_path)
+        if base_entry:
+            base_path = bundle_dir / f"content-{base_entry['hash']}-v4"
+            if base_path.exists():
+                return base_path
+    return None
+
+
+def load_config(
+    bundle_dir: Path,
+    file_map: Dict[str, Any],
+    name: str,
+    download_dir: Optional[Path] = None,
+    base_file_map: Optional[Dict[str, Any]] = None,
+) -> Any:
+    if name not in file_map and (base_file_map is None or name not in base_file_map):
         raise KeyError(f"Config '{name}' missing from content manifest")
-    h = entry["hash"]
-    cfg_path = bundle_dir / f"content-{h}-v4"
-    if not cfg_path.exists():
-        raise FileNotFoundError(f"Content file missing for '{name}': {cfg_path}")
+    cfg_path = resolve_entry_path(
+        bundle_dir,
+        file_map,
+        name,
+        download_dir=download_dir,
+        base_file_map=base_file_map,
+    )
+    if cfg_path is None:
+        raise FileNotFoundError(f"Content file missing for '{name}'")
     val, _ = unpack_msgpack(cfg_path.read_bytes())
     return val
 
@@ -994,15 +1062,23 @@ def extract_unityfs_image(bundle_path: Path):
     return decode_unity_texture(res_s, w, h, fmt)
 
 
-def load_hud_sprite_atlas(bundle_dir: Path, file_map: Dict[str, Any]):
+def load_hud_sprite_atlas(
+    bundle_dir: Path,
+    file_map: Dict[str, Any],
+    download_dir: Optional[Path] = None,
+    base_file_map: Optional[Dict[str, Any]] = None,
+):
     """Decode unity-bundled-assets_ui-prefabs_hud_atlas-hud_spriteatlasv2 into (atlas_img, rdm)."""
     if Image is None:
         return None, {}
-    atlas_entry = file_map.get("unity-bundled-assets_ui-prefabs_hud_atlas-hud_spriteatlasv2")
-    if not atlas_entry:
-        return None, {}
-    atlas_path = bundle_dir / f"content-{atlas_entry['hash']}-v4"
-    if not atlas_path.exists():
+    atlas_path = resolve_entry_path(
+        bundle_dir,
+        file_map,
+        "unity-bundled-assets_ui-prefabs_hud_atlas-hud_spriteatlasv2",
+        download_dir=download_dir,
+        base_file_map=base_file_map,
+    )
+    if atlas_path is None:
         return None, {}
     nodes = parse_unityfs_nodes(atlas_path)
     cab = next(d for nn, d in nodes if not nn.endswith(".resS"))
@@ -1094,10 +1170,21 @@ def main() -> None:
         default="public/assets/files/game-data.json",
         help="Output JSON path (relative to repo root or absolute)",
     )
+    parser.add_argument(
+        "--download-dir",
+        default=str(DEFAULT_DOWNLOAD_DIR),
+        help="Path to Metalstorm OTA content-download/aircombat cache directory",
+    )
+    parser.add_argument(
+        "--no-ota",
+        action="store_true",
+        help="Ignore OTA content-download overlay and read base content-bundle only",
+    )
     args = parser.parse_args()
 
     repo_root = Path(__file__).resolve().parent.parent
     bundle_dir = Path(args.game_dir) / "Metalstorm_Data" / "content-bundle"
+    download_dir: Optional[Path] = None if args.no_ota else Path(args.download_dir)
     out_path = Path(args.out)
     if not out_path.is_absolute():
         out_path = repo_root / out_path
@@ -1107,17 +1194,25 @@ def main() -> None:
     cards_dir = repo_root / "public" / "assets" / "images" / "planes-cards"
 
     print(f"Reading Metalstorm bundle: {bundle_dir}")
-    bundle_manifest, content_manifest = load_manifests(bundle_dir)
+    bundle_manifest, content_manifest, base_content_manifest, active_cm_hash, ota_active = load_manifests(
+        bundle_dir, download_dir=download_dir
+    )
     file_map = content_manifest["fileManifestsByRelativePath"]
+    base_file_map = base_content_manifest["fileManifestsByRelativePath"]
+    active_dl_dir: Optional[Path] = download_dir if ota_active else None
+    if ota_active:
+        print(f"  OTA overlay active: {download_dir} (manifest {active_cm_hash})")
+    else:
+        print(f"  Using base content-bundle only (manifest {active_cm_hash})")
 
-    vehicles = load_config(bundle_dir, file_map, "vehicles-aircraft.config")
-    upgrade_tracks = load_config(bundle_dir, file_map, "upgrade-track.config")
-    modules_simple = load_config(bundle_dir, file_map, "modules-simple.config")
-    main_cfg = load_config(bundle_dir, file_map, "config.config")
-    hangar_levels_raw = load_config(bundle_dir, file_map, "Hangar Level.config")
-    _families = load_config(bundle_dir, file_map, "families-generated.config")
-    loc_en = load_config(bundle_dir, file_map, "loc-en-US.config")["loc-en-US"]["localizedStrings"]
-    loc_es = load_config(bundle_dir, file_map, "loc-es-ES.config")["loc-es-ES"]["localizedStrings"]
+    vehicles = load_config(bundle_dir, file_map, "vehicles-aircraft.config", download_dir=active_dl_dir, base_file_map=base_file_map)
+    upgrade_tracks = load_config(bundle_dir, file_map, "upgrade-track.config", download_dir=active_dl_dir, base_file_map=base_file_map)
+    modules_simple = load_config(bundle_dir, file_map, "modules-simple.config", download_dir=active_dl_dir, base_file_map=base_file_map)
+    main_cfg = load_config(bundle_dir, file_map, "config.config", download_dir=active_dl_dir, base_file_map=base_file_map)
+    hangar_levels_raw = load_config(bundle_dir, file_map, "Hangar Level.config", download_dir=active_dl_dir, base_file_map=base_file_map)
+    _families = load_config(bundle_dir, file_map, "families-generated.config", download_dir=active_dl_dir, base_file_map=base_file_map)
+    loc_en = load_config(bundle_dir, file_map, "loc-en-US.config", download_dir=active_dl_dir, base_file_map=base_file_map)["loc-en-US"]["localizedStrings"]
+    loc_es = load_config(bundle_dir, file_map, "loc-es-ES.config", download_dir=active_dl_dir, base_file_map=base_file_map)["loc-es-ES"]["localizedStrings"]
 
     # 1. Resources + official rendered part icons
     parts_dir = repo_root / "public" / "assets" / "images" / "parts"
@@ -1126,13 +1221,18 @@ def main() -> None:
         print("  [warn] Pillow not installed — skipping part icon PNG extraction.")
     else:
         for short_key, bundle_name in PART_ICON_BUNDLES.items():
-            entry = file_map.get(bundle_name)
-            if not entry:
+            if bundle_name not in file_map and bundle_name not in base_file_map:
                 print(f"  [warn] Icon bundle missing for {short_key}: {bundle_name}")
                 continue
-            b_path = bundle_dir / f"content-{entry['hash']}-v4"
-            if not b_path.exists():
-                print(f"  [warn] Icon content file missing: {b_path}")
+            b_path = resolve_entry_path(
+                bundle_dir,
+                file_map,
+                bundle_name,
+                download_dir=active_dl_dir,
+                base_file_map=base_file_map,
+            )
+            if b_path is None:
+                print(f"  [warn] Icon content file missing for {short_key}: {bundle_name}")
                 continue
             if extract_unityfs_texture(b_path, parts_dir / f"{short_key}.png", size_px=128):
                 extracted_icons += 1
@@ -1308,7 +1408,12 @@ def main() -> None:
                 }
             )
 
-    hud_atlas_img, hud_atlas_rdm = load_hud_sprite_atlas(bundle_dir, file_map)
+    hud_atlas_img, hud_atlas_rdm = load_hud_sprite_atlas(
+        bundle_dir,
+        file_map,
+        download_dir=active_dl_dir,
+        base_file_map=base_file_map,
+    )
     if hud_atlas_img is not None:
         print(f"  Loaded HUD SpriteAtlas ({hud_atlas_img.size[0]}x{hud_atlas_img.size[1]}, {len(hud_atlas_rdm)} sprites)")
 
@@ -1344,12 +1449,14 @@ def main() -> None:
             icon_cache[cache_key] = result
             return result
         b_name = asset_path_to_bundle(rel_path)
-        entry = file_map.get(b_name)
-        if not entry:
-            icon_cache[cache_key] = None
-            return None
-        b_path = bundle_dir / f"content-{entry['hash']}-v4"
-        if not b_path.exists():
+        b_path = resolve_entry_path(
+            bundle_dir,
+            file_map,
+            b_name,
+            download_dir=active_dl_dir,
+            base_file_map=base_file_map,
+        )
+        if b_path is None:
             icon_cache[cache_key] = None
             return None
         try:
@@ -1498,23 +1605,27 @@ def main() -> None:
         if full_icon_rel and Image is not None:
             card_out = cards_dir / f"{slug}.webp"
             b_name = asset_path_to_bundle(full_icon_rel)
-            entry = file_map.get(b_name)
-            if entry:
-                b_path = bundle_dir / f"content-{entry['hash']}-v4"
-                if b_path.exists():
-                    try:
-                        img = extract_unityfs_image(b_path)
-                        if img is not None:
-                            img = crop_transparent_pad(img, pad_ratio=0.06)
-                            if img.width > 480:
-                                new_h = max(1, int(round(img.height * (480 / img.width))))
-                                img = img.resize((480, new_h), Image.Resampling.LANCZOS)
-                            card_out.parent.mkdir(parents=True, exist_ok=True)
-                            img.save(card_out, format="WEBP", quality=88, method=4)
-                            card_image_url = f"/assets/images/planes-cards/{slug}.webp"
-                            extracted_cards += 1
-                    except Exception as exc:
-                        print(f"  [warn] Failed to extract card image for {slug}: {exc}")
+            b_path = resolve_entry_path(
+                bundle_dir,
+                file_map,
+                b_name,
+                download_dir=active_dl_dir,
+                base_file_map=base_file_map,
+            )
+            if b_path is not None:
+                try:
+                    img = extract_unityfs_image(b_path)
+                    if img is not None:
+                        img = crop_transparent_pad(img, pad_ratio=0.06)
+                        if img.width > 480:
+                            new_h = max(1, int(round(img.height * (480 / img.width))))
+                            img = img.resize((480, new_h), Image.Resampling.LANCZOS)
+                        card_out.parent.mkdir(parents=True, exist_ok=True)
+                        img.save(card_out, format="WEBP", quality=88, method=4)
+                        card_image_url = f"/assets/images/planes-cards/{slug}.webp"
+                        extracted_cards += 1
+                except Exception as exc:
+                    print(f"  [warn] Failed to extract card image for {slug}: {exc}")
         elif (cards_dir / f"{slug}.webp").exists():
             card_image_url = f"/assets/images/planes-cards/{slug}.webp"
 
@@ -1524,27 +1635,31 @@ def main() -> None:
             solid_rel = (v.get("hudConfig") or {}).get("filledArrowIconPath") or ""
             if solid_rel:
                 b_name = asset_path_to_bundle(solid_rel)
-                entry = file_map.get(b_name)
-                if entry:
-                    b_path = bundle_dir / f"content-{entry['hash']}-v4"
-                    if b_path.exists():
-                        try:
-                            s_img = extract_unityfs_image(b_path)
-                            if s_img is not None:
-                                max_dim = max(s_img.width, s_img.height)
-                                if max_dim > 128:
-                                    scale = 128 / max_dim
-                                    s_img = s_img.resize(
-                                        (max(1, int(round(s_img.width * scale))), max(1, int(round(s_img.height * scale)))),
-                                        Image.Resampling.LANCZOS,
-                                    )
-                                out_icon = icons_dir / f"jet-{slug}-icon-solid.png"
-                                out_icon.parent.mkdir(parents=True, exist_ok=True)
-                                s_img.save(out_icon, format="PNG", optimize=True)
-                                icon_url = f"/assets/planes/icons/{out_icon.name}"
-                                extracted_solid_icons += 1
-                        except Exception as exc:
-                            print(f"  [warn] Failed to extract solid icon for {slug}: {exc}")
+                b_path = resolve_entry_path(
+                    bundle_dir,
+                    file_map,
+                    b_name,
+                    download_dir=active_dl_dir,
+                    base_file_map=base_file_map,
+                )
+                if b_path is not None:
+                    try:
+                        s_img = extract_unityfs_image(b_path)
+                        if s_img is not None:
+                            max_dim = max(s_img.width, s_img.height)
+                            if max_dim > 128:
+                                scale = 128 / max_dim
+                                s_img = s_img.resize(
+                                    (max(1, int(round(s_img.width * scale))), max(1, int(round(s_img.height * scale)))),
+                                    Image.Resampling.LANCZOS,
+                                )
+                            out_icon = icons_dir / f"jet-{slug}-icon-solid.png"
+                            out_icon.parent.mkdir(parents=True, exist_ok=True)
+                            s_img.save(out_icon, format="PNG", optimize=True)
+                            icon_url = f"/assets/planes/icons/{out_icon.name}"
+                            extracted_solid_icons += 1
+                    except Exception as exc:
+                        print(f"  [warn] Failed to extract solid icon for {slug}: {exc}")
 
         # Family mod slot unlock levels
         fam_obj = _families.get(family_id) or {}
@@ -1816,6 +1931,7 @@ def main() -> None:
             "bundleVersion": bundle_manifest.get("bundleVersion", ""),
             "clientBuildId": bundle_manifest.get("clientBuildId", ""),
             "clientPlatformVersion": bundle_manifest.get("clientPlatformVersion", 0),
+            "contentManifestHash": active_cm_hash,
             "extractedAtUtc": datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
             "aircraftCount": len(aircraft_out),
         },
